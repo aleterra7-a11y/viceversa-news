@@ -1,0 +1,37 @@
+{
+  "updated": "2026-11-28",
+  "items": [
+    {
+      "date": "2026-11-01",
+      "kind": "software",
+      "title": "discoDSP OB-Xd 4",
+      "summary": "The free-spirited Oberheim clone grows up: version 4 is rebuilt around a real OB-X8 and ships with a librarian for the hardware synth. Retromulator 2.4 lands alongside it.",
+      "source": "discoDSP",
+      "url": "https://www.discodsp.com/news/archive"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "software",
+      "title": "Native Instruments Massive XL",
+      "summary": "The successor to Massive X and NI's first big synth since the inMusic takeover: over a hundred new wavetables, reworked modulation and new sound-design tools.",
+      "source": "MusicTech",
+      "url": "https://musictech.com/news/gear/native-instruments-massive-xl-everything-you-need-to-know/"
+    },
+    {
+      "date": "2026-11-10",
+      "kind": "software",
+      "title": "Modbap Wax Theory",
+      "summary": "A vinyl-emulation plug-in, the second in Modbap's new effects family. Built to add record crackle, wear and that pressed-to-wax character to digital tracks.",
+      "source": "Sound On Sound",
+      "url": "https://www.soundonsound.com/news?page=578"
+    },
+    {
+      "date": "2026-05-14",
+      "kind": "hardware",
+      "title": "Polyend Drums",
+      "summary": "An eight-track hybrid drum machine: four analogue voices next to digital and sample engines, a fader that morphs between two kits, and eight separate outputs.",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/music-tech/the-drum-machine-we-would-want-to-use-and-own-ourselves-polyend-drums-combines-the-best-of-analogue-and-digital"
+    }
+  ]
+}
