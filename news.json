@@ -1,6 +1,46 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "items": [
+    {
+      "date": "2026-11-30",
+      "kind": "software",
+      "title": "Synth Palace The Synth Palace",
+      "summary": "Free instrument bundling nine vintage-flavoured synth engines, playable three at a time as layers or keyboard splits, with built-in effects and a MIDI idea generator. Easy retro pads and leads at zero cost.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/11/30/the-synth-palace-combines-nine-vintage-inspired-synths-in-one-plugin/"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "software",
+      "title": "Newfangled Audio Obliterate 2",
+      "summary": "Newfangled's free distorting filter gets a big upgrade: six drive flavours, noise sources, a warping reverb and morphing modulation. Great for gritty basslines, aggressive electro textures and resampled FX.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/newfangled-audio-releases-obliterate-v2-0-70280"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "software",
+      "title": "The Zooo SonicSoup",
+      "summary": "Mac sound-design tool that breeds new sounds by mutating and selecting from plugin parameters, samples or audio, then lets you drag results straight into the DAW. Handy when presets feel stale.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/the-zooo-releases-sonicsoup---sound-design-tool-based-on-evolution-theory-70276"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "software",
+      "title": "All The Machines UN/T-02",
+      "summary": "Semi-modular FM drum machine plugin: six four-operator voices, patch-cord modulation and a Euclidean, polymetric sequencer. Ideal for clicky minimal percussion and metallic electro hits, in VST3, AU and CLAP.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/11/27/all-the-machines-releases-un-t-02-semi-modular-fm-drum-machine/"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "software",
+      "title": "Sbrauser Audio Plissken",
+      "summary": "Mac-only tube/FET saturator paired with filters and a syncable LFO, so drive and tone can move in time with the track. Useful for adding motion and warmth to synths, drums and buses.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/sbrauser-audio-releases-plissken---the-modurator-70184"
+    },
     {
       "date": "2026-11-01",
       "kind": "software",
