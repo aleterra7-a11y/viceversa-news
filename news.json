@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "date": "2026-12-03",
+      "kind": "software",
+      "title": "Sinevibes Malfunction v3",
+      "summary": "Sinevibes rebuilds its circuit-bending filter with oversampling, a five-mode state-variable filter up to 48 dB/oct and two synced LFOs, ideal for glitchy textures on minimal percussion and synth lines.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "software",
+      "title": "u-he Tyrell Pro",
+      "summary": "u-he announces a rewritten, more powerful sibling of its free Tyrell N6 subtractive synth, loading nearly all old N6 patches; a free public beta starts by mid-December, with an intro offer.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "software",
+      "title": "Noisebud Black Box",
+      "summary": "Former Patreon-only mastering processor goes public for Mac and Windows: it analyses the mix for a starting point, lets you dial processing amount by ear and offers loudness-matched before/after comparison.",
+      "source": "KVR Audio",
+      "url": "https://kvraudio.com/news/noisebud-releases-black-box-mastering-system-for-windows-and-macos-70340"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "software",
+      "title": "Sonicbits Exakt 1.4",
+      "summary": "Free update to the four-operator FM synth adds per-note MPE expression, a CLAP version and new presets, plus better loading of classic Yamaha TX81Z/DX100 SysEx banks for vintage FM bass and bells.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/01/sonicbits-exakt-1-4-mpe-clap/"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "software",
+      "title": "Silicon Antiques Mellt FM-1, Tant KS-2, Tonnau WT-3",
+      "summary": "Three free Apple Silicon synths (FM, Karplus-Strong and wavetable) share a VCS3-style pin-matrix for patching modulation, a playful way to build plucks, metallic tones and evolving pads.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/01/silicon-antiques-intros-three-free-synths-with-vcs3-style-pin-matrix-modulation/"
+    },
     {
       "date": "2026-12-01",
       "kind": "software",
