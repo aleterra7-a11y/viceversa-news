@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-03",
+      "kind": "software",
+      "title": "Kymatika Sounds Astra Fields",
+      "summary": "An ambient looper/delay modelled on the SOMA Cosmos idea: up to four drifting, out-of-sync playheads smear loops into evolving textures, with ducking, filters and width controls. VST3/AU/standalone for $19, plus iOS AUv3.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/kymatika-sounds-astra-fields-an-ambient-looper-delay-plugin-inspired-by-the-soma-cosmos.html"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "software",
+      "title": "Isla Electronics VANIX",
+      "summary": "Isla Electronics has released VANIX, billed as the first software emulation of Yamaha's AN1X virtual-analog synth, a late-90s favourite for fat basses and trance-era leads that was long missing from plugin form.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/isla-electronics-vanix.html"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "software",
+      "title": "The Usual Suspects JADE",
+      "summary": "A free emulator of Roland's JD-990 Super JD rack from The Usual Suspects, released alongside a free set of Roland and BOSS effects emulators. Worth grabbing for classic 90s digital pads, stabs and house textures.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/the-usual-suspects-jade-a-free-roland-jd-990-super-jd-synthesizer-simulator.html"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "hardware",
+      "title": "Behringer Enigma",
+      "summary": "Behringer's Eurorack take on the Buchla Music Easel 208 has entered production at around $399, putting West Coast complex oscillator and low-pass gate sounds within reach of modular users on a budget.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/behringer-enigma-a-399-buchla-easel-208-synthesizer-clone-replica-for-eurorack.html"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "hardware",
+      "title": "Xfer Records Shrub (M-Vave FM-1)",
+      "summary": "Xfer's Shrub firmware, a compact Serum-style engine for the M-Vave FM-1, grows up: it now adds a drum synth, 16-voice polyphony and USB host support, turning a cheap box into a serious sketchpad.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
+    },
     {
       "date": "2026-12-03",
       "kind": "software",
