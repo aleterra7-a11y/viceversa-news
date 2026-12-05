@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "date": "2026-12-04",
+      "kind": "software",
+      "title": "AudioKit Pro Super C80",
+      "summary": "A two-layer polysynth for iPhone, iPad and Mac modelled on the CS-80 spirit, with MPE, poly aftertouch, microtuning, arpeggiator and step sequencer; runs standalone or as AUv3 inside Logic and other hosts.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/04/super-c80-brings-cs-80-inspired-polyphonic-synthesis-to-iphone-ipad-and-mac/"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "software",
+      "title": "Terminal VST Instant 8",
+      "summary": "An eight-track drum sampler and step sequencer aimed squarely at techno: each lane takes a one-shot, an FM voice or transient-sliced loop chunks, making quick work of hypnotic, loop-based grooves. VST3/AU, Mac and Windows.",
+      "source": "KVR Audio",
+      "url": "https://kvraudio.com/news/terminal-vst-releases-instant-8---techno-focused-sampler-and-sequencer-vst3-and-au-70336"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "software",
+      "title": "DSPTone DioDrive 1.1.5 & Polyresonator 1.1.7",
+      "summary": "Free updates for two DSPTone effects: the DioDrive saturator gains selectable 2x–16x oversampling plus pre/post filtering, while Polyresonator adds per-band panning, a drive stage and a post high-cut for taming harsh resonances.",
+      "source": "KVR Audio",
+      "url": "https://kvraudio.com/news/dsptone-updates-diodrive-and-polyresonator-plugins-70352"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "software",
+      "title": "Telepathic Instruments Orchid V",
+      "summary": "The plugin edition of the Orchid chord synth brings its one-finger chord engine and sound design into the DAW as VST3/AU or standalone, handy for sketching pads and progressions in house and electronica.",
+      "source": "Gearnews",
+      "url": "https://www.gearnews.com/telepathic-instruments-orchid-synth/"
+    },
     {
       "date": "2026-12-03",
       "kind": "software",
