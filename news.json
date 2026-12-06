@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-05",
+      "kind": "hardware",
+      "title": "ASM Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
+      "summary": "A gold, 300-unit run of the 73-key Hydrasynth Deluxe made with Jean-Michel Jarre, loaded with patches rebuilt from the Oxygène stems; same dual-engine, poly-aftertouch wavemorphing core underneath.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/05/asm-announces-hydrasynth-deluxe-oxygene-50th-anniversary-edition/"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "software",
+      "title": "Audio Modeling SWAM Percussion Designer",
+      "summary": "Physical-modelling percussion plugin that synthesises every hit from exciters, modal filters and resonators instead of samples, so rolls and flams respond naturally. Handy for organic, non-repeating minimal and house percussion.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/05/audio-modeling-swam-percussion-designer-uses-physical-modeling-to-create-percussion/"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "software",
+      "title": "Groove OS 3.0 for M-VAVE FM-1",
+      "summary": "Alternative firmware that turns the cheap FM-1 keyboard into a standalone eight-track groovebox with scenes, song mode and a perform layout, plus an iPad companion for mixing, AUv3 effects and stem export.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/05/groove-os-3-0-turns-m-vave-fm-1-into-a-standalone-groovebox-with-optional-ipad-screen/"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "software",
+      "title": "Audiofile Engineering SoundEdit 1.4",
+      "summary": "The macOS audio editor gains an editable spectrogram with brush and lasso tools, plus click and dropout repair and multichannel recording — useful for cleaning field recordings and samples before they hit the mix.",
+      "source": "KVR Audio",
+      "url": "https://kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "software",
+      "title": "Fanan Team Zodiak",
+      "summary": "Free live groovebox plugin with a ReBirth-style feel: eight channels that each host any instrument plugin, 32 patterns per channel and a node-based effects chain, aimed at jamming loops in real time.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365"
+    },
     {
       "date": "2026-12-04",
       "kind": "software",
