@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-09",
+      "kind": "software",
+      "title": "Bitwig Studio 6.2 (public beta)",
+      "summary": "Bitwig's next update lets notes and clips drive parameter modulation, adds local zplane-powered stem splitting into six parts and ARA 2 for Melodyne-style editing. Beta open to Upgrade Plan users; full release early 2027.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/09/bitwig-studio-6-2-enters-public-beta-event-modulators-stem-separation-ara-2/"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "hardware",
+      "title": "Erica Synths Bullfrog Mix",
+      "summary": "A compact four-channel live mixer rounding out the Bullfrog family, with per-channel EQ and cue, built-in delay and BBD-flavoured reverb, a master compressor and a DJ-style filter for jam setups. Around €650 ex VAT.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/09/erica-synths-bullfrog-mix-completes-the-bullfrog-ecosystem/"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "software",
+      "title": "Altered Labs 9A9, 8A8, 6A6 & CA-78",
+      "summary": "Four software takes on Roland's 909, 808, 606 and CR-78, each with per-voice drive, step lanes up to 64 steps, swing, randomisers and multi-out. VST3/AU, AUv3, Linux and VCV Rack, about $10 each.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/08/altered-labs-releases-four-drum-machines-for-ios-desktop-vcv-rack/"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "hardware",
+      "title": "Blue Lantern TecXoX, tecDoc, TecWT, TecVox & TecAmbient",
+      "summary": "Five digital Eurorack modules (also in Moog format) packing dozens of engines each: techno drums and synths, 808/909-style percussion, wavetables, speech and ambient chords. Browser demos let you audition before buying; $135 presale.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/08/blue-lantern-intros-five-new-modules-for-euro-moog-format-that-you-can-try-before-you-buy/"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "software",
+      "title": "PhotonDSP 3D GammaDelay & 3D WideEngine",
+      "summary": "Two Windows VST3 effects: a tape-style delay that spectrally ducks its repeats away from the dry signal, and a five-band stereo shaper with per-band pan, Haas and detune plus M/S tools and metering.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/08/photondsp-intros-3d-gammadelay-wideengine-interactive-3d-audio-plugins/"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "software",
+      "title": "Tonecraft Tokyo LOCUS WAVE",
+      "summary": "A free wavetable synth for Mac and Windows that places each sound on an animatable stereo/depth XY field, with three oscillators, MPE, a MIDI-exporting sequencer and a landscape-based wavetable generator. $15 Pro expansion.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/08/tonecraft-tokyo-locus-wave-is-a-free-spatial-wavetable-synth-for-mac-windows/"
+    },
     {
       "date": "2026-12-05",
       "kind": "hardware",
