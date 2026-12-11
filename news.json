@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "date": "2026-12-10",
+      "kind": "software",
+      "title": "Conceptual Machines Rhythmica",
+      "summary": "A resynthesis drum plugin that analyses recorded hits and rebuilds them as editable synth layers, with 808/909-style analog voices, a p-lock step sequencer, ratchets and MIDI/WAV export.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/10/conceptual-machines-rhythmica-resynthesis-drum-machine/"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "hardware",
+      "title": "Dreadbox Artemis firmware 1.2.0",
+      "summary": "Free update for the Artemis polysynth adding a proper modulation matrix page with MPE sources, two new BBD effects, reworked reverbs, triplet/dotted sync values and a 32-note arpeggiator.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/10/dreadbox-artemis-gets-new-modulation-matrix-and-bbd-effects-in-firmware-v1-2-0/"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "hardware",
+      "title": "Waldorf Blofeld Final Orange Edition",
+      "summary": "Waldorf ends Blofeld production with a last run of 600 orange units, desktop and keyboard. Same 25-voice wavetable/VA engine, plus a discounted plugin voucher for buyers this month.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "software",
+      "title": "NoiseAsh Audio Heater 3",
+      "summary": "Channel strip built on neural analog models: 37 saturation flavours, four compressor types and a tube EQ in a reorderable chain, plus an AI assistant suggesting starting settings. VST3/AU/AAX.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/noiseash-audio-releases-heater-3---ai-powered-channel-strip-with-neural-analog-modeling-70475"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "software",
+      "title": "091Audio SDDelay",
+      "summary": "Stereo delay with multiband ducking built in, keyed from input, sidechain or itself, plus a Euclidean multi-tap engine up to 32 taps. Handy for rhythmic house and minimal throws without mud.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/091audio-releases-sddelay---delay-with-multi-band-ducking-and-euclidean-multi-tap-vst3-and-au-70473"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "software",
+      "title": "Array Sounds Array Studio",
+      "summary": "New 64-track DAW for macOS and Windows with VST3/AU hosting, built-in drum machine, sampler, granular instrument and a video editor, sold as a one-time $99 licence with no subscription.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/10/array-sounds-introduces-array-studio-daw-creative-suite/"
+    },
     {
       "date": "2026-12-09",
       "kind": "software",
