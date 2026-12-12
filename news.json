@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "date": "2026-12-11",
+      "kind": "hardware",
+      "title": "Torso Electronics S4 (2026 revision)",
+      "summary": "Torso's sculpting sampler gets a hardware refresh: 14 GB of internal storage, over three times more, plus higher-resolution, sturdier encoders. Same software and tape-style four-track workflow, still $999.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/11/torso-electronics-updates-s4-sampler-14gb-storage-redesigned-controls/"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hardware",
+      "title": "Future Retro SWYNX 2",
+      "summary": "A clock hub for mixed setups: four independent MIDI/DIN Sync outputs, MIDI or CV clock in, MIDI-to-CV, USB-C and Ableton Link. Handy for locking vintage drum machines to a DAW; on Kickstarter now.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/11/future-retro-introduces-swynx-2-sync-hub-with-four-midi-din-outputs/"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "software",
+      "title": "Roland FANTOM-0 OS 1.50",
+      "summary": "Free firmware for FANTOM-06/07/08 adds Phonograph, Exciter and JD Multi effects, DAW control for Cubase and Studio Pro, and savable templates for the master comp/EQ section.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/11/roland-fantom-0-update-1-50-adds-new-effects-daw-support/"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "software",
+      "title": "Marek Dendes CRUX",
+      "summary": "A 16-voice iOS/macOS synth (standalone and AUv3) with three oscillators choosing from wavetable, Plaits/Braids-style, six-op FM, sampler and VA engines, 48 filter models, MPE and built-in effects, for $14.99.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/crux-a-flagship-multi-engine-synthesizer-for-ios-and-macos.html"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hardware",
+      "title": "SinTH2 Engine",
+      "summary": "A compact desktop take on the 60-voice SinTH2 synth, keeping the same engine and presets with eight assignable controls and a parameter editor. Due January 2027, price not yet announced.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/11/sinth2-engine-version-brings-monster-synth-power-to-compact-desktop-format/"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "hardware",
+      "title": "Behringer Polivoks",
+      "summary": "A €219 duophonic analog recreation of the Soviet Polivoks, built with its original designer: two VCOs, the gritty low-pass/band-pass filter, looping envelopes, MIDI and CV, in a Eurorack-mountable case.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
+    },
     {
       "date": "2026-12-10",
       "kind": "software",
