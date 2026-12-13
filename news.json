@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "date": "2026-12-12",
+      "kind": "hardware",
+      "title": "Behringer AQ64L",
+      "summary": "An 8x8 RGB pad grid for launching clips, with 16 function keys, ready-made Ableton Live and FL Studio scripts,. Behringer also published a kit for building your own firmware. Price not yet announced.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/12/first-look-behringer-aq64l-64-pad-clip-launch-grid-with-custom-firmware-support/"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "software",
+      "title": "Fangtooth Instruments D'Orchestra",
+      "summary": "A free sampled 1979 Crumar Performer string machine (VST3/AU), with blendable mic channels, controls for tape-style drift, a sub-oscillator, XY modulation and built-in spring and shimmer reverbs. Good for lush retro pads in house tracks.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "hardware",
+      "title": "Behringer MINI POPS 7",
+      "summary": "An analog remake of the Korg rhythm box Jarre used on Oxygène: 13 voices, a 16-step sequencer, chainable patterns, onboard distortion and nine separate outputs for processing each voice. It costs $229.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "software",
+      "title": "Audial Synth",
+      "summary": "A free open-source fork of the Vital wavetable synth. Its optional, subscription-based Resynth feature analyses a one-shot sample and returns an editable patch. Handy for rebuilding a reference sound instead of sampling it.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "software",
+      "title": "Warsaw Wave Revolt",
+      "summary": "A debut synth plugin (VST3/AU/LV2) with four generator slots, dual multimode filters, eight modulators in a patch matrix, MSEGs and a multi-FX rack. A free version lets you try it before paying.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html"
+    },
     {
       "date": "2026-12-11",
       "kind": "hardware",
