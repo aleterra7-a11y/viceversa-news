@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "date": "2026-12-13",
+      "kind": "software",
+      "title": "Tensorpunk VAELIS",
+      "summary": "A neural resampler that pushes samples or whole tracks through local Stable Audio 3.0 models, morphing and reshaping them into new textures, playable instruments or beat-synced DJ material. Useful for fresh sound-design starting points.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hardware",
+      "title": "Thorwegian Noaidi",
+      "summary": "An open-hardware 32-voice virtual-analog synth running on an FPGA at 96 kHz, with eight detuned oscillator elements per voice, dual multimode filters, S/PDIF out and hackable firmware. Pre-orders open, shipping planned for early 2027.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "software",
+      "title": "Retrosynth MySynthesizers.online",
+      "summary": "The browser platform now offers patch editors and emulated engines for 32 classic synths, SysEx import/export and a 64-track MIDI sequencer, letting you manage vintage hardware sounds or play them without owning the originals.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/13/mysynthesizers-online-adds-browser-synth-editors-midi-daw-and-usb-modules/"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "software",
+      "title": "Grosserd FUNDUS",
+      "summary": "Twelve synth engines, from FM and phase distortion to analog-style poly and semi-modular, packed into a cheap app for TrimUI Brick handhelds, with layering, MIDI clock, effects and recording for sketching ideas on the go.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/12/fundus-brings-12-retro-synths-to-the-trimui-brick-brick-pro/"
+    },
     {
       "date": "2026-12-12",
       "kind": "hardware",
@@ -448,14 +480,6 @@
       "summary": "A vinyl-emulation plug-in, the second in Modbap's new effects family. Built to add record crackle, wear and that pressed-to-wax character to digital tracks.",
       "source": "Sound On Sound",
       "url": "https://www.soundonsound.com/news?page=578"
-    },
-    {
-      "date": "2026-05-14",
-      "kind": "hardware",
-      "title": "Polyend Drums",
-      "summary": "An eight-track hybrid drum machine: four analogue voices next to digital and sample engines, a fader that morphs between two kits, and eight separate outputs.",
-      "source": "MusicRadar",
-      "url": "https://www.musicradar.com/music-tech/the-drum-machine-we-would-want-to-use-and-own-ourselves-polyend-drums-combines-the-best-of-analogue-and-digital"
     }
   ]
 }
