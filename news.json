@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "date": "2026-12-14",
+      "kind": "software",
+      "title": "Modbap Tape Theory",
+      "summary": "A tape-degradation plug-in where one main control takes audio from clean playback to heavily worn VHS, cassette or reel-to-reel character, with bias and noise controls. Handy for lo-fi grit on drums and pads.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/14/modbap-tape-theory-brings-vhs-cassette-and-reel-to-reel-wear-into-a-plug-in/"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "software",
+      "title": "Universal Audio UA Universe",
+      "summary": "Now in public beta, this platform lets LUNA users create, share and install community-made Add-Ons that extend the free DAW and work alongside installed plug-ins. Worth watching if LUNA is part of your setup.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/14/universal-audio-opens-luna-to-community-built-tools-with-ua-universe/"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "software",
+      "title": "Mirak Audio Atoma",
+      "summary": "A Mac/Windows modular canvas with 45 built-in instruments, sequencers and effects, plus third-party plugin hosting, binaural spatial processing and four-scene morphing. Interesting for evolving, spatial sound design beyond a linear chain.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/14/atoma-is-a-new-modular-spatial-workstation-plugin-suite-for-mac-windows/"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "software",
+      "title": "Boberg 700",
+      "summary": "A macOS instrument recreating Buchla's rare 1987 Buchla 700 digital synth, offering FM, Chebyshev waveshaping, multitimbral control and a complex sequencer. A route to unusual metallic and evolving timbres without hunting vintage hardware.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hardware",
+      "title": "Light Reft OCTOPUS",
+      "summary": "A MIDI interface and hub with eight independent DIN outputs, two USB-C ports switchable between host and device, and a standalone splitter mode. Useful for clocking and sequencing a hardware rig without a computer.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/14/light-reft-octopus-eight-port-midi-interface-usb-hub/"
+    },
     {
       "date": "2026-12-13",
       "kind": "software",
@@ -440,46 +480,6 @@
       "summary": "Mac sound-design tool that breeds new sounds by mutating and selecting from plugin parameters, samples or audio, then lets you drag results straight into the DAW. Handy when presets feel stale.",
       "source": "KVR Audio",
       "url": "https://www.kvraudio.com/news/the-zooo-releases-sonicsoup---sound-design-tool-based-on-evolution-theory-70276"
-    },
-    {
-      "date": "2026-11-27",
-      "kind": "software",
-      "title": "All The Machines UN/T-02",
-      "summary": "Semi-modular FM drum machine plugin: six four-operator voices, patch-cord modulation and a Euclidean, polymetric sequencer. Ideal for clicky minimal percussion and metallic electro hits, in VST3, AU and CLAP.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/11/27/all-the-machines-releases-un-t-02-semi-modular-fm-drum-machine/"
-    },
-    {
-      "date": "2026-11-25",
-      "kind": "software",
-      "title": "Sbrauser Audio Plissken",
-      "summary": "Mac-only tube/FET saturator paired with filters and a syncable LFO, so drive and tone can move in time with the track. Useful for adding motion and warmth to synths, drums and buses.",
-      "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/sbrauser-audio-releases-plissken---the-modurator-70184"
-    },
-    {
-      "date": "2026-11-01",
-      "kind": "software",
-      "title": "discoDSP OB-Xd 4",
-      "summary": "The free-spirited Oberheim clone grows up: version 4 is rebuilt around a real OB-X8 and ships with a librarian for the hardware synth. Retromulator 2.4 lands alongside it.",
-      "source": "discoDSP",
-      "url": "https://www.discodsp.com/news/archive"
-    },
-    {
-      "date": "2026-10-28",
-      "kind": "software",
-      "title": "Native Instruments Massive XL",
-      "summary": "The successor to Massive X and NI's first big synth since the inMusic takeover: over a hundred new wavetables, reworked modulation and new sound-design tools.",
-      "source": "MusicTech",
-      "url": "https://musictech.com/news/gear/native-instruments-massive-xl-everything-you-need-to-know/"
-    },
-    {
-      "date": "2026-11-10",
-      "kind": "software",
-      "title": "Modbap Wax Theory",
-      "summary": "A vinyl-emulation plug-in, the second in Modbap's new effects family. Built to add record crackle, wear and that pressed-to-wax character to digital tracks.",
-      "source": "Sound On Sound",
-      "url": "https://www.soundonsound.com/news?page=578"
     }
   ]
 }
