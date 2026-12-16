@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-15",
+      "kind": "software",
+      "title": "Arturia Mix VOCALS",
+      "summary": "Arturia's one-window vocal chain plugin stacks EQ, denoise, dual compressors, de-esser, resonance taming, saturation, doubler and time effects, with genre presets and a live mode for fast vocal toplines.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/15/arturia-releases-mix-vocals-all-in-one-vocal-processor/"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "software",
+      "title": "Acustica Audio VISTA",
+      "summary": "Free standalone measurement lab for macOS and Windows that profiles plugins and outboard gear across dozens of tests, compares chains side by side and exports data, handy for checking what your saturators really do.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "hardware",
+      "title": "Hampshire Electronics Cerberus",
+      "summary": "A 16HP Eurorack voice combining a through-zero SSI2130 analog oscillator with two digital engines offering FM, wavetable or noise, plus filters, onboard effects and a quantizer for complete basslines and leads.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/15/hampshire-electronics-cerberus-pairs-ssi2130-analog-vco-with-two-digital-engines/"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "software",
+      "title": "Keepsake Cartridge",
+      "summary": "Inexpensive Mac drum plugin with four glitchy voices built from tiny sample slices, bitcrushing, one-bit noise and ring mod, plus a tempo-synced buffer for randomised, lo-fi percussion in minimal grooves.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/15/keepsake-cartridge-is-a-four-voice-glitch-drum-synth-for-mac/"
+    },
     {
       "date": "2026-12-14",
       "kind": "software",
@@ -90,30 +122,6 @@
       "url": "https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/"
     },
     {
-      "date": "2026-12-10",
-      "kind": "hardware",
-      "title": "Behringer MINI POPS 7",
-      "summary": "An analog remake of the Korg rhythm box Jarre used on Oxygène: 13 voices, a 16-step sequencer, chainable patterns, onboard distortion and nine separate outputs for processing each voice. It costs $229.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/"
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "software",
-      "title": "Audial Synth",
-      "summary": "A free open-source fork of the Vital wavetable synth. Its optional, subscription-based Resynth feature analyses a one-shot sample and returns an editable patch. Handy for rebuilding a reference sound instead of sampling it.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/"
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "software",
-      "title": "Warsaw Wave Revolt",
-      "summary": "A debut synth plugin (VST3/AU/LV2) with four generator slots, dual multimode filters, eight modulators in a patch matrix, MSEGs and a multi-FX rack. A free version lets you try it before paying.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html"
-    },
-    {
       "date": "2026-12-11",
       "kind": "hardware",
       "title": "Torso Electronics S4 (2026 revision)",
@@ -154,12 +162,12 @@
       "url": "https://www.synthtopia.com/content/2026/12/11/sinth2-engine-version-brings-monster-synth-power-to-compact-desktop-format/"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "kind": "hardware",
-      "title": "Behringer Polivoks",
-      "summary": "A €219 duophonic analog recreation of the Soviet Polivoks, built with its original designer: two VCOs, the gritty low-pass/band-pass filter, looping envelopes, MIDI and CV, in a Eurorack-mountable case.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
+      "title": "Behringer MINI POPS 7",
+      "summary": "An analog remake of the Korg rhythm box Jarre used on Oxygène: 13 voices, a 16-step sequencer, chainable patterns, onboard distortion and nine separate outputs for processing each voice. It costs $229.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/"
     },
     {
       "date": "2026-12-10",
@@ -186,6 +194,22 @@
       "url": "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/"
     },
     {
+      "date": "2026-12-10",
+      "kind": "software",
+      "title": "Array Sounds Array Studio",
+      "summary": "New 64-track DAW for macOS and Windows with VST3/AU hosting, built-in drum machine, sampler, granular instrument and a video editor, sold as a one-time $99 licence with no subscription.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/10/array-sounds-introduces-array-studio-daw-creative-suite/"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "software",
+      "title": "Audial Synth",
+      "summary": "A free open-source fork of the Vital wavetable synth. Its optional, subscription-based Resynth feature analyses a one-shot sample and returns an editable patch. Handy for rebuilding a reference sound instead of sampling it.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/"
+    },
+    {
       "date": "2026-12-09",
       "kind": "software",
       "title": "NoiseAsh Audio Heater 3",
@@ -202,14 +226,6 @@
       "url": "https://www.kvraudio.com/news/091audio-releases-sddelay---delay-with-multi-band-ducking-and-euclidean-multi-tap-vst3-and-au-70473"
     },
     {
-      "date": "2026-12-10",
-      "kind": "software",
-      "title": "Array Sounds Array Studio",
-      "summary": "New 64-track DAW for macOS and Windows with VST3/AU hosting, built-in drum machine, sampler, granular instrument and a video editor, sold as a one-time $99 licence with no subscription.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/10/array-sounds-introduces-array-studio-daw-creative-suite/"
-    },
-    {
       "date": "2026-12-09",
       "kind": "software",
       "title": "Bitwig Studio 6.2 (public beta)",
@@ -224,6 +240,22 @@
       "summary": "A compact four-channel live mixer rounding out the Bullfrog family, with per-channel EQ and cue, built-in delay and BBD-flavoured reverb, a master compressor and a DJ-style filter for jam setups. Around €650 ex VAT.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/09/erica-synths-bullfrog-mix-completes-the-bullfrog-ecosystem/"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "software",
+      "title": "Warsaw Wave Revolt",
+      "summary": "A debut synth plugin (VST3/AU/LV2) with four generator slots, dual multimode filters, eight modulators in a patch matrix, MSEGs and a multi-FX rack. A free version lets you try it before paying.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "hardware",
+      "title": "Behringer Polivoks",
+      "summary": "A €219 duophonic analog recreation of the Soviet Polivoks, built with its original designer: two VCOs, the gritty low-pass/band-pass filter, looping envelopes, MIDI and CV, in a Eurorack-mountable case.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
     },
     {
       "date": "2026-12-08",
@@ -290,20 +322,20 @@
       "url": "https://kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362"
     },
     {
-      "date": "2026-12-03",
-      "kind": "software",
-      "title": "Fanan Team Zodiak",
-      "summary": "Free live groovebox plugin with a ReBirth-style feel: eight channels that each host any instrument plugin, 32 patterns per channel and a node-based effects chain, aimed at jamming loops in real time.",
-      "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365"
-    },
-    {
       "date": "2026-12-04",
       "kind": "software",
       "title": "AudioKit Pro Super C80",
       "summary": "A two-layer polysynth for iPhone, iPad and Mac modelled on the CS-80 spirit, with MPE, poly aftertouch, microtuning, arpeggiator and step sequencer; runs standalone or as AUv3 inside Logic and other hosts.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/04/super-c80-brings-cs-80-inspired-polyphonic-synthesis-to-iphone-ipad-and-mac/"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "software",
+      "title": "Fanan Team Zodiak",
+      "summary": "Free live groovebox plugin with a ReBirth-style feel: eight channels that each host any instrument plugin, 32 patterns per channel and a node-based effects chain, aimed at jamming loops in real time.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365"
     },
     {
       "date": "2026-12-03",
@@ -320,14 +352,6 @@
       "summary": "Free updates for two DSPTone effects: the DioDrive saturator gains selectable 2x–16x oversampling plus pre/post filtering, while Polyresonator adds per-band panning, a drive stage and a post high-cut for taming harsh resonances.",
       "source": "KVR Audio",
       "url": "https://kvraudio.com/news/dsptone-updates-diodrive-and-polyresonator-plugins-70352"
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "software",
-      "title": "Telepathic Instruments Orchid V",
-      "summary": "The plugin edition of the Orchid chord synth brings its one-finger chord engine and sound design into the DAW as VST3/AU or standalone, handy for sketching pads and progressions in house and electronica.",
-      "source": "Gearnews",
-      "url": "https://www.gearnews.com/telepathic-instruments-orchid-synth/"
     },
     {
       "date": "2026-12-03",
@@ -362,20 +386,20 @@
       "url": "https://synthanatomy.com/2026/12/behringer-enigma-a-399-buchla-easel-208-synthesizer-clone-replica-for-eurorack.html"
     },
     {
-      "date": "2026-12-02",
-      "kind": "hardware",
-      "title": "Xfer Records Shrub (M-Vave FM-1)",
-      "summary": "Xfer's Shrub firmware, a compact Serum-style engine for the M-Vave FM-1, grows up: it now adds a drum synth, 16-voice polyphony and USB host support, turning a cheap box into a serious sketchpad.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
-    },
-    {
       "date": "2026-12-03",
       "kind": "software",
       "title": "Sinevibes Malfunction v3",
       "summary": "Sinevibes rebuilds its circuit-bending filter with oversampling, a five-mode state-variable filter up to 48 dB/oct and two synced LFOs, ideal for glitchy textures on minimal percussion and synth lines.",
       "source": "Synth Anatomy",
       "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "hardware",
+      "title": "Xfer Records Shrub (M-Vave FM-1)",
+      "summary": "Xfer's Shrub firmware, a compact Serum-style engine for the M-Vave FM-1, grows up: it now adds a drum synth, 16-voice polyphony and USB host support, turning a cheap box into a serious sketchpad.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
     },
     {
       "date": "2026-12-02",
@@ -392,6 +416,14 @@
       "summary": "Former Patreon-only mastering processor goes public for Mac and Windows: it analyses the mix for a starting point, lets you dial processing amount by ear and offers loudness-matched before/after comparison.",
       "source": "KVR Audio",
       "url": "https://kvraudio.com/news/noisebud-releases-black-box-mastering-system-for-windows-and-macos-70340"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "software",
+      "title": "Telepathic Instruments Orchid V",
+      "summary": "The plugin edition of the Orchid chord synth brings its one-finger chord engine and sound design into the DAW as VST3/AU or standalone, handy for sketching pads and progressions in house and electronica.",
+      "source": "Gearnews",
+      "url": "https://www.gearnews.com/telepathic-instruments-orchid-synth/"
     },
     {
       "date": "2026-12-01",
@@ -448,38 +480,6 @@
       "summary": "Synth and effect plugin for Mac and Windows built on four cross-fed delay lines per voice, morphing from synced echoes to tuned resonances, with up to 16 voices for metallic, evolving tones.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/11/30/datamind-audio-zeelay-cross-feedback-delay-synth/"
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "software",
-      "title": "Sting acid sequencer",
-      "summary": "Algorithmic sequencer for iPhone and iPad that generates acid lines, arps, basslines and counterpoint, running as AUv3 with MIDI out, Ableton Link and Launchpad support to drive synths.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/11/30/sting-algorithmic-acid-sequencer-ios/"
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "software",
-      "title": "Synth Palace The Synth Palace",
-      "summary": "Free instrument bundling nine vintage-flavoured synth engines, playable three at a time as layers or keyboard splits, with built-in effects and a MIDI idea generator. Easy retro pads and leads at zero cost.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/11/30/the-synth-palace-combines-nine-vintage-inspired-synths-in-one-plugin/"
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "software",
-      "title": "Newfangled Audio Obliterate 2",
-      "summary": "Newfangled's free distorting filter gets a big upgrade: six drive flavours, noise sources, a warping reverb and morphing modulation. Great for gritty basslines, aggressive electro textures and resampled FX.",
-      "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/newfangled-audio-releases-obliterate-v2-0-70280"
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "software",
-      "title": "The Zooo SonicSoup",
-      "summary": "Mac sound-design tool that breeds new sounds by mutating and selecting from plugin parameters, samples or audio, then lets you drag results straight into the DAW. Handy when presets feel stale.",
-      "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/the-zooo-releases-sonicsoup---sound-design-tool-based-on-evolution-theory-70276"
     }
   ]
 }
