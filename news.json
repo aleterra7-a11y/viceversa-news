@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-16",
+      "kind": "software",
+      "title": "Akai MPC OS 3.11",
+      "summary": "Free MPC firmware adding live and sample-based pitch-to-MIDI, automatic kit slicing from loops, fresh drum-machine and supersaw oscillators plus Euclidean sequencing – handy for flipping grooves into editable house patterns.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/16/akai-mpc-os-3-11-pitch-to-midi-new-synthesis-euclidean-sequencing/"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "software",
+      "title": "Baby Audio BA-Connect",
+      "summary": "A standalone modular playground with 51 building blocks – sound sources, effects, modulators and MIDI tools – for patching custom instruments or whole arrangements; currently open as a free public beta.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/16/baby-audio-ba-connect-modular-music-making-environment/"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "hardware",
+      "title": "Polyend Tracker CE 1.1.0",
+      "summary": "Firmware update for the Tracker CE bringing a new OXIDE synth engine, extra effect plugins and the first community-contributed features, giving the groovebox more sound-design range for minimal and electro sketches.",
+      "source": "Gearnews",
+      "url": "https://www.gearnews.com/polyend-tracker-synth/"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "hardware",
+      "title": "Supercritical Redshift 6 firmware 2.0",
+      "summary": "A free OS upgrade gives the Redshift 6 polysynth a phase-driven Delta Wave oscillator engine and a rebuilt preset browser with tags and filters, widening its palette beyond classic analog-style tones.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/15/supercritical-redshift-6-firmware-update-2-0-delta-wave/"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "software",
+      "title": "Rubigo Electric Piano",
+      "summary": "Free, lightweight tine electric piano plugin built on physical modelling rather than samples, in VST3, CLAP and AU – a low-CPU option for deep house chords and soulful keys layers.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/"
+    },
     {
       "date": "2026-12-15",
       "kind": "software",
@@ -440,46 +480,6 @@
       "summary": "Three free Apple Silicon synths (FM, Karplus-Strong and wavetable) share a VCS3-style pin-matrix for patching modulation, a playful way to build plucks, metallic tones and evolving pads.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/01/silicon-antiques-intros-three-free-synths-with-vcs3-style-pin-matrix-modulation/"
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "software",
-      "title": "Uwyn LinnStrument",
-      "summary": "Geert Bevin's LinnStrument arrives as an AUv3 instrument and MIDI plugin for iOS and macOS, with a virtual 16x8 pad grid and the hardware's step sequencer, giving expressive playing for $9.99.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/uwyn-linnstrument-brings-roger-linn-s-expressive-midi-controller-to-ios-and-macos.html"
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "hardware",
-      "title": "Kodamo EssenceFM 8.0b",
-      "summary": "Free firmware for the EssenceFM desktop synth reworks the FM engine, adds a steeper filter and four new effects, plus better modulation and tighter MIDI sync for its sequencer.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/11/30/kodamo-essencefm-8-0b-firmware-update/"
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "hardware",
-      "title": "ALM Bits Happen",
-      "summary": "A Eurorack wavetable oscillator and modulator with no CPU: an analog VCO core drives 8-bit waves read from swappable EPROMs, for gritty lo-fi timbres and modulation in a modular rig.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/11/alm-bits-happen-a-digital-wavetable-oscillator-driven-by-an-analog-vco.html"
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "software",
-      "title": "Sinevibes Robotizer 2",
-      "summary": "The second version of this tempo-synced repeater blends step-sequenced repeats with randomised stutters, an easy way to add glitchy movement and variation to drum loops and minimal grooves.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/11/30/sinevibes-robotizer-v2/"
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "software",
-      "title": "DataMind Audio Zeelay",
-      "summary": "Synth and effect plugin for Mac and Windows built on four cross-fed delay lines per voice, morphing from synced echoes to tuned resonances, with up to 16 voices for metallic, evolving tones.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/11/30/datamind-audio-zeelay-cross-feedback-delay-synth/"
     }
   ]
 }
