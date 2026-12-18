@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "kind": "software",
+      "title": "Fingerlab Phynth",
+      "summary": "Six-voice, four-operator FM synth for iOS and macOS, standalone or AUv3, where physics modulators such as gravity and bounce drive the sound. Useful for metallic plucks and drifting percussion that never quite repeat.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/fingerlab-phynth-an-fm-synth-for-ios-macos-with-a-physics-and-aphex-twin-twist.html"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "software",
+      "title": "Native Instruments Massive XL 2.1",
+      "summary": "Free update bringing MPE to the flagship wavetable synth, plus quicker audio-to-preset generation with stereo sample support and a customisable startup patch. Expressive controllers can now shape basses and leads note by note.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "hardware",
+      "title": "GS-Music bree6 Four Octaves Edition",
+      "summary": "The six-voice analog polysynth now comes with 49 semi-weighted, aftertouch-equipped keys. Its ladder filter, chorus and delay are unchanged, giving house players more room for two-handed chords and warm pads.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "software",
+      "title": "SpaceKidLabs ALIAS & FAX",
+      "summary": "Two free open-source plugins: ALIAS builds a synth voice around deliberate sawtooth aliasing, while FAX degrades audio by passing it through a 1-bit image. Quick sources of digital grit for electro and glitchy minimal.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "hardware",
+      "title": "Native Instruments Maschine+ 2.4",
+      "summary": "Free firmware opening the standalone groovebox to Linux VST plugins loaded from SD card, Lua scripting and root access. Adventurous users can extend their DAW-less rig, though unofficial plugins may affect stability.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/native-instruments-maschine-2-4-unlocks-its-system-lets-you-use-custom-vsts-and-more.html"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "software",
+      "title": "Audio Hertz Mo.pre",
+      "summary": "Pedal-inspired plugin pairing neural-modelled overdrive with a resonant ladder filter, plus tone control and auto gain. A fast way to add bite and movement to basslines, drum loops and acid parts while keeping levels matched.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599"
+    },
     {
       "date": "2026-12-16",
       "kind": "software",
@@ -432,54 +480,6 @@
       "summary": "Sinevibes rebuilds its circuit-bending filter with oversampling, a five-mode state-variable filter up to 48 dB/oct and two synced LFOs, ideal for glitchy textures on minimal percussion and synth lines.",
       "source": "Synth Anatomy",
       "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html"
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "hardware",
-      "title": "Xfer Records Shrub (M-Vave FM-1)",
-      "summary": "Xfer's Shrub firmware, a compact Serum-style engine for the M-Vave FM-1, grows up: it now adds a drum synth, 16-voice polyphony and USB host support, turning a cheap box into a serious sketchpad.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "software",
-      "title": "u-he Tyrell Pro",
-      "summary": "u-he announces a rewritten, more powerful sibling of its free Tyrell N6 subtractive synth, loading nearly all old N6 patches; a free public beta starts by mid-December, with an intro offer.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html"
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "software",
-      "title": "Noisebud Black Box",
-      "summary": "Former Patreon-only mastering processor goes public for Mac and Windows: it analyses the mix for a starting point, lets you dial processing amount by ear and offers loudness-matched before/after comparison.",
-      "source": "KVR Audio",
-      "url": "https://kvraudio.com/news/noisebud-releases-black-box-mastering-system-for-windows-and-macos-70340"
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "software",
-      "title": "Telepathic Instruments Orchid V",
-      "summary": "The plugin edition of the Orchid chord synth brings its one-finger chord engine and sound design into the DAW as VST3/AU or standalone, handy for sketching pads and progressions in house and electronica.",
-      "source": "Gearnews",
-      "url": "https://www.gearnews.com/telepathic-instruments-orchid-synth/"
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "software",
-      "title": "Sonicbits Exakt 1.4",
-      "summary": "Free update to the four-operator FM synth adds per-note MPE expression, a CLAP version and new presets, plus better loading of classic Yamaha TX81Z/DX100 SysEx banks for vintage FM bass and bells.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/01/sonicbits-exakt-1-4-mpe-clap/"
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "software",
-      "title": "Silicon Antiques Mellt FM-1, Tant KS-2, Tonnau WT-3",
-      "summary": "Three free Apple Silicon synths (FM, Karplus-Strong and wavetable) share a VCS3-style pin-matrix for patching modulation, a playful way to build plucks, metallic tones and evolving pads.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/01/silicon-antiques-intros-three-free-synths-with-vcs3-style-pin-matrix-modulation/"
     }
   ]
 }
