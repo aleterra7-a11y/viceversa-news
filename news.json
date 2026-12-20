@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "date": "2026-12-19",
+      "kind": "software",
+      "title": "Waldorf Lector 2",
+      "summary": "Overhauled vocoder plugin with up to 100 bands and three blendable carriers: an internal synth, a Streichfett string engine or external sidechain. Good for turning drum loops and spoken hooks into tonal layers.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/19/waldorf-lector-2-vocoder-three-carrier-sources/"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "software",
+      "title": "Steinberg Cubasis 3.9",
+      "summary": "Free update for the iOS and Android DAW, adding tape saturation, a MIDI arpeggiator and, on supported Apple devices, separation into as many as six stems. Handy for sketching remixes and edits away from the studio.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-six-part-stem-separation/"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "software",
+      "title": "Disekt Lab Hiccup",
+      "summary": "Max for Live glitch effect for Live 12 running twelve processors across two 16-step lanes, each with its own length. Automating its four patterns gives quick fills and evolving variation on minimal drum loops.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/18/disekt-lab-hiccup-adds-two-lane-glitch-sequencing-to-ableton-live-12/"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "software",
+      "title": "Slate Digital Sirocco Rack",
+      "summary": "Creative multi-effect plugin modelled on a pedalboard, with fifteen modules, including a rotary speaker, arranged in series or parallel. MIDI mapping and automation make it practical for hands-on movement on synths and percussion.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/18/slate-digital-introduces-sirocco-rack-creative-effects-plug-in/"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "software",
+      "title": "Red Mirror Audio COVEN",
+      "summary": "Modular soft synth due in January 2027, hosting seven engine types from wavetable to physical modelling that can modulate one another. Morphing between four patch versions suits long, shifting textures and basslines.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/18/red-mirror-audio-coven-combines-seven-synthesis-engines-in-a-modular-software-synth/"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "hardware",
+      "title": "Polyend Drums",
+      "summary": "Hybrid drum machine pairing analog and digital engines with sample playback, first shown at Superbooth 2026 and now available. One box can cover punchy kicks, synthetic percussion and sampled hats for house and electro.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/polyend-drums-a-hybrid-drum-machine-a-la-tr-1000-from-poland.html"
+    },
     {
       "date": "2026-12-18",
       "kind": "software",
@@ -432,54 +480,6 @@
       "summary": "An eight-track drum sampler and step sequencer aimed squarely at techno: each lane takes a one-shot, an FM voice or transient-sliced loop chunks, making quick work of hypnotic, loop-based grooves. VST3/AU, Mac and Windows.",
       "source": "KVR Audio",
       "url": "https://kvraudio.com/news/terminal-vst-releases-instant-8---techno-focused-sampler-and-sequencer-vst3-and-au-70336"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "software",
-      "title": "DSPTone DioDrive 1.1.5 & Polyresonator 1.1.7",
-      "summary": "Free updates for two DSPTone effects: the DioDrive saturator gains selectable 2x–16x oversampling plus pre/post filtering, while Polyresonator adds per-band panning, a drive stage and a post high-cut for taming harsh resonances.",
-      "source": "KVR Audio",
-      "url": "https://kvraudio.com/news/dsptone-updates-diodrive-and-polyresonator-plugins-70352"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "software",
-      "title": "Kymatika Sounds Astra Fields",
-      "summary": "An ambient looper/delay modelled on the SOMA Cosmos idea: up to four drifting, out-of-sync playheads smear loops into evolving textures, with ducking, filters and width controls. VST3/AU/standalone for $19, plus iOS AUv3.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/kymatika-sounds-astra-fields-an-ambient-looper-delay-plugin-inspired-by-the-soma-cosmos.html"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "software",
-      "title": "Isla Electronics VANIX",
-      "summary": "Isla Electronics has released VANIX, billed as the first software emulation of Yamaha's AN1X virtual-analog synth, a late-90s favourite for fat basses and trance-era leads that was long missing from plugin form.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/isla-electronics-vanix.html"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "software",
-      "title": "The Usual Suspects JADE",
-      "summary": "A free emulator of Roland's JD-990 Super JD rack from The Usual Suspects, released alongside a free set of Roland and BOSS effects emulators. Worth grabbing for classic 90s digital pads, stabs and house textures.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/the-usual-suspects-jade-a-free-roland-jd-990-super-jd-synthesizer-simulator.html"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "hardware",
-      "title": "Behringer Enigma",
-      "summary": "Behringer's Eurorack take on the Buchla Music Easel 208 has entered production at around $399, putting West Coast complex oscillator and low-pass gate sounds within reach of modular users on a budget.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/behringer-enigma-a-399-buchla-easel-208-synthesizer-clone-replica-for-eurorack.html"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "software",
-      "title": "Sinevibes Malfunction v3",
-      "summary": "Sinevibes rebuilds its circuit-bending filter with oversampling, a five-mode state-variable filter up to 48 dB/oct and two synced LFOs, ideal for glitchy textures on minimal percussion and synth lines.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html"
     }
   ]
 }
