@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-20",
+      "kind": "software",
+      "title": "VirSyn Tera Pro 3.4",
+      "summary": "Free update to the iOS/macOS modular synth adds a sample oscillator that loads your own recordings or Freesound finds, with granular and vintage-sampler modes for textures and lo-fi grit.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/20/virsyn-tera-pro-3-4-sample-oscillator/"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hardware",
+      "title": "SoundForce SFC-5 V3",
+      "summary": "Dedicated USB MIDI controller with 73 knobs and switches laid out for Prophet-5 software, now with a display and two-way sync with Arturia's Prophet-5 V, so plugin patching feels like the real panel.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/19/soundforce-sfc-5-v3-brings-hands-on-control-to-prophet-5-software-synths/"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hardware",
+      "title": "Electro-Smith Daisy Seed3 Desktop Dev Kit",
+      "summary": "Development board with knobs, switches, audio, MIDI and CV I/O built around the new Daisy Seed3, aimed at producers who want to prototype their own synths, effects or samplers without designing hardware from scratch.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/19/daisy-seed3-desktop-dev-kit-makes-it-easier-to-build-custom-synths-effects-and-samplers/"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hardware",
+      "title": "DroloFX x Butterfly Effects Kanopi",
+      "summary": "Stereo pedal pairing two loopers with granular slicing, pitch and reverse control plus onboard effects and MIDI sync; handy for live resampling of synth lines and building evolving textures in time.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/19/drolofx-kanopi-pedal-combines-two-stereo-loopers-with-granular-effects/"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "hardware",
+      "title": "Nyström Instruments HUM 2",
+      "summary": "Multi-timbral polysynth with several sound engines and generative sequencing, first shown at Superbooth and now shipping; a hands-on box for evolving parts and ambient-leaning grooves.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html"
+    },
     {
       "date": "2026-12-19",
       "kind": "software",
@@ -440,46 +480,6 @@
       "summary": "Physical-modelling percussion plugin that synthesises every hit from exciters, modal filters and resonators instead of samples, so rolls and flams respond naturally. Handy for organic, non-repeating minimal and house percussion.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/05/audio-modeling-swam-percussion-designer-uses-physical-modeling-to-create-percussion/"
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "software",
-      "title": "Groove OS 3.0 for M-VAVE FM-1",
-      "summary": "Alternative firmware that turns the cheap FM-1 keyboard into a standalone eight-track groovebox with scenes, song mode and a perform layout, plus an iPad companion for mixing, AUv3 effects and stem export.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/05/groove-os-3-0-turns-m-vave-fm-1-into-a-standalone-groovebox-with-optional-ipad-screen/"
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "software",
-      "title": "Audiofile Engineering SoundEdit 1.4",
-      "summary": "The macOS audio editor gains an editable spectrogram with brush and lasso tools, plus click and dropout repair and multichannel recording — useful for cleaning field recordings and samples before they hit the mix.",
-      "source": "KVR Audio",
-      "url": "https://kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362"
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "software",
-      "title": "AudioKit Pro Super C80",
-      "summary": "A two-layer polysynth for iPhone, iPad and Mac modelled on the CS-80 spirit, with MPE, poly aftertouch, microtuning, arpeggiator and step sequencer; runs standalone or as AUv3 inside Logic and other hosts.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/04/super-c80-brings-cs-80-inspired-polyphonic-synthesis-to-iphone-ipad-and-mac/"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "software",
-      "title": "Fanan Team Zodiak",
-      "summary": "Free live groovebox plugin with a ReBirth-style feel: eight channels that each host any instrument plugin, 32 patterns per channel and a node-based effects chain, aimed at jamming loops in real time.",
-      "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365"
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "software",
-      "title": "Terminal VST Instant 8",
-      "summary": "An eight-track drum sampler and step sequencer aimed squarely at techno: each lane takes a one-shot, an FM voice or transient-sliced loop chunks, making quick work of hypnotic, loop-based grooves. VST3/AU, Mac and Windows.",
-      "source": "KVR Audio",
-      "url": "https://kvraudio.com/news/terminal-vst-releases-instant-8---techno-focused-sampler-and-sequencer-vst3-and-au-70336"
     }
   ]
 }
