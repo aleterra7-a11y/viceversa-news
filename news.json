@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "date": "2026-12-21",
+      "kind": "software",
+      "title": "Monocle Instruments Sors",
+      "summary": "Four-voice West Coast semi-modular synth plugin with a wavefolding complex oscillator, modeled vactrol low-pass gates, patch bay and MPE, handy for plucky, organic percussive tones in minimal and electro.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/21/monocle-instruments-intros-sors-a-semi-modular-west-coast-software-synth/"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "software",
+      "title": "Past To Future CSA-424",
+      "summary": "Plugin modeled on a four-track cassette portastudio, with channel preamps and EQ, 16 tape formulations, two speeds, varispeed and noise reduction, for adding lo-fi wobble and saturation to stems or buses.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/21/csa-424-puts-a-four-track-cassette-recorder-into-your-daw/"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "software",
+      "title": "Fovea Acoustics LensVox",
+      "summary": "Free vocal ambience plugin combining reverb types, synced delay and a wide space effect that automatically duck under the singer and bloom between phrases, keeping vocals upfront without manual automation.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/21/fovea-acoustics-releases-free-lensvox-vocal-effects-plugin/"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "hardware",
+      "title": "TronixSynth Pokari",
+      "summary": "Handmade four-voice touch synth inspired by the Atari POKEY chip, played via 12 touch pads, knobs and a light sensor, offering gritty 8-bit tones alongside conventional sounds for chiptune-flavoured electro.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/21/tronixsynth-introduces-pokari-pokey-inspired-touch-synth/"
+    },
     {
       "date": "2026-12-20",
       "kind": "software",
@@ -448,38 +480,6 @@
       "summary": "Five digital Eurorack modules (also in Moog format) packing dozens of engines each: techno drums and synths, 808/909-style percussion, wavetables, speech and ambient chords. Browser demos let you audition before buying; $135 presale.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/08/blue-lantern-intros-five-new-modules-for-euro-moog-format-that-you-can-try-before-you-buy/"
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "software",
-      "title": "PhotonDSP 3D GammaDelay & 3D WideEngine",
-      "summary": "Two Windows VST3 effects: a tape-style delay that spectrally ducks its repeats away from the dry signal, and a five-band stereo shaper with per-band pan, Haas and detune plus M/S tools and metering.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/08/photondsp-intros-3d-gammadelay-wideengine-interactive-3d-audio-plugins/"
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "software",
-      "title": "Tonecraft Tokyo LOCUS WAVE",
-      "summary": "A free wavetable synth for Mac and Windows that places each sound on an animatable stereo/depth XY field, with three oscillators, MPE, a MIDI-exporting sequencer and a landscape-based wavetable generator. $15 Pro expansion.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/08/tonecraft-tokyo-locus-wave-is-a-free-spatial-wavetable-synth-for-mac-windows/"
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "hardware",
-      "title": "ASM Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
-      "summary": "A gold, 300-unit run of the 73-key Hydrasynth Deluxe made with Jean-Michel Jarre, loaded with patches rebuilt from the Oxygène stems; same dual-engine, poly-aftertouch wavemorphing core underneath.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/05/asm-announces-hydrasynth-deluxe-oxygene-50th-anniversary-edition/"
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "software",
-      "title": "Audio Modeling SWAM Percussion Designer",
-      "summary": "Physical-modelling percussion plugin that synthesises every hit from exciters, modal filters and resonators instead of samples, so rolls and flams respond naturally. Handy for organic, non-repeating minimal and house percussion.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/05/audio-modeling-swam-percussion-designer-uses-physical-modeling-to-create-percussion/"
     }
   ]
 }
