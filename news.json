@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-22",
+      "kind": "software",
+      "title": "DenverSynthLabs SUPER-80",
+      "summary": "A plugin take on Roland's MKS-80 Super Jupiter, built with Charlie Clouser: swappable filter models, original SysEx patch loading, step-snapshot sequencer and built-in chorus, drive and delay. VST3/AU/standalone, introductory $50.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/22/super-80-recreates-the-roland-mks-80-super-jupiter-in-a-plugin/"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hardware",
+      "title": "Conte Audio Lab Matrix 6000 for M-VAVE FM-1",
+      "summary": "Free open-source firmware that turns the budget M-VAVE FM-1 into a six-voice Oberheim Matrix-style analog-modelled poly, with a 10-slot mod matrix, Matrix SysEx import, Euclidean sequencer and Ableton Link over Wi-Fi.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/22/matrix-6000-adds-oberheim-matrix-style-synthesis-to-the-m-vave-fm-1/"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "software",
+      "title": "Acustica Audio BOY-8",
+      "summary": "Acustica's new synth plugin for macOS and Windows models the eight-voice Oberheim OB polysynths from 1979, aiming at the fat, brassy analog pads and leads that defined classic synth-pop and house.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/acustica-audio-boy-8-an-emulation-of-oberheim-s-iconic-8-voice-ob-synths.html"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "software",
+      "title": "Luke Bradford Waveboard 2.1",
+      "summary": "The touch-patched modular synth app now lets you play its 30 built-in instruments on iPhone, while patch building stays on iPad. Ten instruments are free; a one-time unlock adds the rest plus WAV recording.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/22/waveboard-modular-synth-now-plays-on-iphone/"
+    },
     {
       "date": "2026-12-21",
       "kind": "software",
@@ -448,38 +480,6 @@
       "summary": "A compact four-channel live mixer rounding out the Bullfrog family, with per-channel EQ and cue, built-in delay and BBD-flavoured reverb, a master compressor and a DJ-style filter for jam setups. Around €650 ex VAT.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/09/erica-synths-bullfrog-mix-completes-the-bullfrog-ecosystem/"
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "software",
-      "title": "Warsaw Wave Revolt",
-      "summary": "A debut synth plugin (VST3/AU/LV2) with four generator slots, dual multimode filters, eight modulators in a patch matrix, MSEGs and a multi-FX rack. A free version lets you try it before paying.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html"
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "hardware",
-      "title": "Behringer Polivoks",
-      "summary": "A €219 duophonic analog recreation of the Soviet Polivoks, built with its original designer: two VCOs, the gritty low-pass/band-pass filter, looping envelopes, MIDI and CV, in a Eurorack-mountable case.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "software",
-      "title": "Altered Labs 9A9, 8A8, 6A6 & CA-78",
-      "summary": "Four software takes on Roland's 909, 808, 606 and CR-78, each with per-voice drive, step lanes up to 64 steps, swing, randomisers and multi-out. VST3/AU, AUv3, Linux and VCV Rack, about $10 each.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/08/altered-labs-releases-four-drum-machines-for-ios-desktop-vcv-rack/"
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "hardware",
-      "title": "Blue Lantern TecXoX, tecDoc, TecWT, TecVox & TecAmbient",
-      "summary": "Five digital Eurorack modules (also in Moog format) packing dozens of engines each: techno drums and synths, 808/909-style percussion, wavetables, speech and ambient chords. Browser demos let you audition before buying; $135 presale.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/08/blue-lantern-intros-five-new-modules-for-euro-moog-format-that-you-can-try-before-you-buy/"
     }
   ]
 }
