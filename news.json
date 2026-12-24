@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "date": "2026-12-23",
+      "kind": "hardware",
+      "title": "Behringer Mutator",
+      "summary": "Behringer's long-promised take on the Mutronics Mutator is finally up for pre-order: a stereo analog filter in Eurorack format, ideal for envelope-followed sweeps and squelchy movement on drums, basses and full loops.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/behringer-mutator.html"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "software",
+      "title": "Studiologic SuperSledge",
+      "summary": "The yellow Studiologic Sledge returns as a software instrument for macOS, Windows, Linux and iOS, giving producers that hardware's punchy virtual-analog character inside the DAW without needing the keyboard itself.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/studiologic-supersledge-the-yellow-sledge-synthesizer-lives-on-in-software.html"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hardware",
+      "title": "ixox preenFM3 firmware 2.0",
+      "summary": "A major free firmware for the open-source preenFM3 desktop synth adds multiple layers and several synthesis engines beyond FM, turning an affordable DIY-friendly box into a far more versatile multitimbral sound source.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/ixox-preenfm3-firmware-2-0-from-an-fm-synth-to-a-multi-layer-multi-engine-open-powerhouse.html"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hardware",
+      "title": "Low Hiss Systems eSPi Mini",
+      "summary": "French maker Low Hiss Systems previews a compact, battery-powered, open-design clone of the E-mu SP-1200, aiming for that gritty 12-bit drum sampling crunch at a price below $1000.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "hardware",
+      "title": "Audiothingies MicroMonsta 2 firmware 3.1",
+      "summary": "The bi-timbral MicroMonsta 2 desktop synth gets a firmware update that lets you load your own wavetables and adds two delay effects, expanding a small, three-oscillator digital box for pads, leads and basses.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html"
+    },
     {
       "date": "2026-12-22",
       "kind": "software",
@@ -440,46 +480,6 @@
       "summary": "New 64-track DAW for macOS and Windows with VST3/AU hosting, built-in drum machine, sampler, granular instrument and a video editor, sold as a one-time $99 licence with no subscription.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/10/array-sounds-introduces-array-studio-daw-creative-suite/"
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "software",
-      "title": "Audial Synth",
-      "summary": "A free open-source fork of the Vital wavetable synth. Its optional, subscription-based Resynth feature analyses a one-shot sample and returns an editable patch. Handy for rebuilding a reference sound instead of sampling it.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/"
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "software",
-      "title": "NoiseAsh Audio Heater 3",
-      "summary": "Channel strip built on neural analog models: 37 saturation flavours, four compressor types and a tube EQ in a reorderable chain, plus an AI assistant suggesting starting settings. VST3/AU/AAX.",
-      "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/noiseash-audio-releases-heater-3---ai-powered-channel-strip-with-neural-analog-modeling-70475"
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "software",
-      "title": "091Audio SDDelay",
-      "summary": "Stereo delay with multiband ducking built in, keyed from input, sidechain or itself, plus a Euclidean multi-tap engine up to 32 taps. Handy for rhythmic house and minimal throws without mud.",
-      "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/091audio-releases-sddelay---delay-with-multi-band-ducking-and-euclidean-multi-tap-vst3-and-au-70473"
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "software",
-      "title": "Bitwig Studio 6.2 (public beta)",
-      "summary": "Bitwig's next update lets notes and clips drive parameter modulation, adds local zplane-powered stem splitting into six parts and ARA 2 for Melodyne-style editing. Beta open to Upgrade Plan users; full release early 2027.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/09/bitwig-studio-6-2-enters-public-beta-event-modulators-stem-separation-ara-2/"
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "hardware",
-      "title": "Erica Synths Bullfrog Mix",
-      "summary": "A compact four-channel live mixer rounding out the Bullfrog family, with per-channel EQ and cue, built-in delay and BBD-flavoured reverb, a master compressor and a DJ-style filter for jam setups. Around €650 ex VAT.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/09/erica-synths-bullfrog-mix-completes-the-bullfrog-ecosystem/"
     }
   ]
 }
