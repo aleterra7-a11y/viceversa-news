@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-24",
+      "kind": "software",
+      "title": "Xfer Records Shrub",
+      "summary": "Steve Duda's compact, Serum-derived wavetable synth, first issued as free firmware in November, now runs free as a plugin on macOS, Windows and Linux, with iOS planned. A no-cost source of modern basses and leads.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "software",
+      "title": "KV331 Audio Synthmaster 3.5",
+      "summary": "Version 3.5 of Synthmaster 3 is out, rebuilding the signal path in full stereo and introducing a redesigned, user-customisable interface, which should make sound design and wide pads in this versatile synth noticeably easier.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/kv331-audio-synthmaster-3-major-update-with-more-features-and-modularity.html"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "software",
+      "title": "Reveal Sound Spire 1.5.5",
+      "summary": "A free update for owners of the popular Spire synth adds wavetable oscillators and an MSEG mode for its LFOs, giving the classic trance and house workhorse far more movement and timbral range.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "software",
+      "title": "Full Bucket Music Subverb",
+      "summary": "New free reverb for macOS and Windows aimed at grainy, lo-fi tails rather than pristine halls. Handy for adding dusty character to minimal percussion, chords and vocal chops without spending anything.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "software",
+      "title": "Surge XT 1.4.0",
+      "summary": "The open-source Surge XT synth reaches version 1.4.0, a major feature release for macOS, Windows and Linux. Still completely free, it remains one of the deepest no-cost hybrid synths for electronic production.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/surge-xt-1-4-0-free-flagship-synth-plugin-gets-a-major-feature-update.html"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "hardware",
+      "title": "Templo Devices 4 Track",
+      "summary": "Portastudio-style portable recorder capturing four mono tracks at 24-bit/48 kHz to SD, with analog preamps, EQ, compander, varispeed, reverse, tape warble, looper mode and USB-C audio interface duty. Pre-orders open, shipping expected August 2027.",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/music-tech/templo-devices-4-track-is-a-vintage-inspired-multitrack-recorder-with-portastudio-vibes"
+    },
     {
       "date": "2026-12-23",
       "kind": "hardware",
@@ -432,54 +480,6 @@
       "summary": "A 16-voice iOS/macOS synth (standalone and AUv3) with three oscillators choosing from wavetable, Plaits/Braids-style, six-op FM, sampler and VA engines, 48 filter models, MPE and built-in effects, for $14.99.",
       "source": "Synth Anatomy",
       "url": "https://synthanatomy.com/2026/12/crux-a-flagship-multi-engine-synthesizer-for-ios-and-macos.html"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "hardware",
-      "title": "SinTH2 Engine",
-      "summary": "A compact desktop take on the 60-voice SinTH2 synth, keeping the same engine and presets with eight assignable controls and a parameter editor. Due January 2027, price not yet announced.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/11/sinth2-engine-version-brings-monster-synth-power-to-compact-desktop-format/"
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "hardware",
-      "title": "Behringer MINI POPS 7",
-      "summary": "An analog remake of the Korg rhythm box Jarre used on Oxygène: 13 voices, a 16-step sequencer, chainable patterns, onboard distortion and nine separate outputs for processing each voice. It costs $229.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/"
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "software",
-      "title": "Conceptual Machines Rhythmica",
-      "summary": "A resynthesis drum plugin that analyses recorded hits and rebuilds them as editable synth layers, with 808/909-style analog voices, a p-lock step sequencer, ratchets and MIDI/WAV export.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/10/conceptual-machines-rhythmica-resynthesis-drum-machine/"
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "hardware",
-      "title": "Dreadbox Artemis firmware 1.2.0",
-      "summary": "Free update for the Artemis polysynth adding a proper modulation matrix page with MPE sources, two new BBD effects, reworked reverbs, triplet/dotted sync values and a 32-note arpeggiator.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/10/dreadbox-artemis-gets-new-modulation-matrix-and-bbd-effects-in-firmware-v1-2-0/"
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "hardware",
-      "title": "Waldorf Blofeld Final Orange Edition",
-      "summary": "Waldorf ends Blofeld production with a last run of 600 orange units, desktop and keyboard. Same 25-voice wavetable/VA engine, plus a discounted plugin voucher for buyers this month.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/"
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "software",
-      "title": "Array Sounds Array Studio",
-      "summary": "New 64-track DAW for macOS and Windows with VST3/AU hosting, built-in drum machine, sampler, granular instrument and a video editor, sold as a one-time $99 licence with no subscription.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/10/array-sounds-introduces-array-studio-daw-creative-suite/"
     }
   ]
 }
