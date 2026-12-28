@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-27",
+      "kind": "hardware",
+      "title": "Befaco ARK 1.1",
+      "summary": "Befaco's 16-track Eurorack groovebox gets fresh synth engines in its 1.1 update and moves to open-source firmware, so modular users can expect community tweaks on top of its sampling and sequencing.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/befaco-ark-a-eurorack-groovebox-with-synths-samples-and-sequencing.html"
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "software",
+      "title": "Bespoke 1.3.0",
+      "summary": "The free open-source modular environment for Mac, Windows and Linux adds Euclidean, rhythm and dot sequencers plus a control recorder, and still hosts VST3 and LV2 plugins inside its patchable canvas.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/27/free-bespoke-virtual-modular-synthesizer-for-linux-mac-windows/"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "software",
+      "title": "BLEASS Spectral Gate",
+      "summary": "A free gate that opens and closes per frequency band rather than across the whole signal, with mid/side handling and external sidechain input, handy for cleaning drum bleed or carving rhythmic textures.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/26/bleass-releases-free-spectral-gate-plugin-for-mac-windows-linux/"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "hardware",
+      "title": "Faderfox Christa",
+      "summary": "Faderfox's new flagship MIDI controller packs 82 freely assignable knobs into one unit, a hands-on option for producers who want deep control over plugin parameters or a hardware rack.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "hardware",
+      "title": "Behringer Pro-VS Mini 3.0",
+      "summary": "Firmware 3.0 turns the compact hybrid vector synth into something broader by adding four-operator FM synthesis alongside new built-in effects, a free upgrade for existing owners.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/behringer-pro-vs-mini-3-0-new-update-supercharges-it-with-4op-fm-new-effects-and-more.html"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "software",
+      "title": "touski SauceBloom",
+      "summary": "An effect rack for loops and samples that chains up to 15 processors from a pool of 25, all morphed from a single XY pad, aimed at fast sample mangling; VST3/AU, $59.",
+      "source": "KVR Audio",
+      "url": "https://www.kvraudio.com/news/touski-releases-saucebloom---effect-rack-for-loops-and-samples-70841"
+    },
     {
       "date": "2026-12-25",
       "kind": "software",
@@ -432,54 +480,6 @@
       "summary": "Inexpensive Mac drum plugin with four glitchy voices built from tiny sample slices, bitcrushing, one-bit noise and ring mod, plus a tempo-synced buffer for randomised, lo-fi percussion in minimal grooves.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/15/keepsake-cartridge-is-a-four-voice-glitch-drum-synth-for-mac/"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "software",
-      "title": "Modbap Tape Theory",
-      "summary": "A tape-degradation plug-in where one main control takes audio from clean playback to heavily worn VHS, cassette or reel-to-reel character, with bias and noise controls. Handy for lo-fi grit on drums and pads.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/14/modbap-tape-theory-brings-vhs-cassette-and-reel-to-reel-wear-into-a-plug-in/"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "software",
-      "title": "Universal Audio UA Universe",
-      "summary": "Now in public beta, this platform lets LUNA users create, share and install community-made Add-Ons that extend the free DAW and work alongside installed plug-ins. Worth watching if LUNA is part of your setup.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/14/universal-audio-opens-luna-to-community-built-tools-with-ua-universe/"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "software",
-      "title": "Mirak Audio Atoma",
-      "summary": "A Mac/Windows modular canvas with 45 built-in instruments, sequencers and effects, plus third-party plugin hosting, binaural spatial processing and four-scene morphing. Interesting for evolving, spatial sound design beyond a linear chain.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/14/atoma-is-a-new-modular-spatial-workstation-plugin-suite-for-mac-windows/"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "software",
-      "title": "Boberg 700",
-      "summary": "A macOS instrument recreating Buchla's rare 1987 Buchla 700 digital synth, offering FM, Chebyshev waveshaping, multitimbral control and a complex sequencer. A route to unusual metallic and evolving timbres without hunting vintage hardware.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "hardware",
-      "title": "Light Reft OCTOPUS",
-      "summary": "A MIDI interface and hub with eight independent DIN outputs, two USB-C ports switchable between host and device, and a standalone splitter mode. Useful for clocking and sequencing a hardware rig without a computer.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/14/light-reft-octopus-eight-port-midi-interface-usb-hub/"
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "software",
-      "title": "Tensorpunk VAELIS",
-      "summary": "A neural resampler that pushes samples or whole tracks through local Stable Audio 3.0 models, morphing and reshaping them into new textures, playable instruments or beat-synced DJ material. Useful for fresh sound-design starting points.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/"
     }
   ]
 }
