@@ -11,6 +11,9 @@ Goal: keep `news.json` fresh for the viceversa site's News page
    (Sound On Sound, MusicRadar, Gearnews, MusicTech, Synthtopia, CDM, KVR, the maker's own site).
    Use WebFetch only on result URLs if a detail is unclear.
 3. Skip anything already in the file (same product or same url), rumours, deals/discounts, sample packs, and non-music tech.
+   `url` must be an article (or maker's page) about that ONE product: never a round-up, weekly list, tag, category or
+   home page, and never the same url for two items. If a product appears only in a round-up, search for its own page;
+   if there is none, skip it. The site hides items that break this rule.
 4. For each item write:
    - `date`: publication/announcement date, YYYY-MM-DD (only if you can see it; otherwise skip the item)
    - `kind`: "software" or "hardware"
