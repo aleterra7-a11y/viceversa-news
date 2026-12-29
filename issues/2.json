@@ -1,0 +1,279 @@
+{
+ "n": 2,
+ "from": "2026-12-07",
+ "to": "2026-12-13",
+ "count": 27,
+ "items": [
+  {
+   "date": "2026-12-13",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Tensorpunk VAELIS",
+   "summary": "A neural resampler that pushes samples or whole tracks through local Stable Audio 3.0 models, morphing and reshaping them into new textures, playable instruments or beat-synced DJ material. Useful for fresh sound-design starting points.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/",
+   "slug": "tensorpunk-vaelis"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Thorwegian Noaidi",
+   "summary": "An open-hardware 32-voice virtual-analog synth running on an FPGA at 96 kHz, with eight detuned oscillator elements per voice, dual multimode filters, S/PDIF out and hackable firmware. Pre-orders open, shipping planned for early 2027.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/",
+   "slug": "thorwegian-noaidi"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Retrosynth MySynthesizers.online",
+   "summary": "The browser platform now offers patch editors and emulated engines for 32 classic synths, SysEx import/export and a 64-track MIDI sequencer, letting you manage vintage hardware sounds or play them without owning the originals.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/mysynthesizers-online-adds-browser-synth-editors-midi-daw-and-usb-modules/",
+   "slug": "retrosynth-mysynthesizers-online"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "hardware",
+   "cat": "studio",
+   "title": "Behringer AQ64L",
+   "summary": "An 8x8 RGB pad grid for launching clips, with 16 function keys, ready-made Ableton Live and FL Studio scripts,. Behringer also published a kit for building your own firmware. Price not yet announced.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/12/first-look-behringer-aq64l-64-pad-clip-launch-grid-with-custom-firmware-support/",
+   "slug": "behringer-aq64l"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Fangtooth Instruments D'Orchestra",
+   "summary": "A free sampled 1979 Crumar Performer string machine (VST3/AU), with blendable mic channels, controls for tape-style drift, a sub-oscillator, XY modulation and built-in spring and shimmer reverbs. Good for lush retro pads in house tracks.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/",
+   "slug": "fangtooth-instruments-d-orchestra"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Grosserd FUNDUS",
+   "summary": "Twelve synth engines, from FM and phase distortion to analog-style poly and semi-modular, packed into a cheap app for TrimUI Brick handhelds, with layering, MIDI clock, effects and recording for sketching ideas on the go.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/12/fundus-brings-12-retro-synths-to-the-trimui-brick-brick-pro/",
+   "slug": "grosserd-fundus"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Torso Electronics S4 (2026 revision)",
+   "summary": "Torso's sculpting sampler gets a hardware refresh: 14 GB of internal storage, over three times more, plus higher-resolution, sturdier encoders. Same software and tape-style four-track workflow, still $999.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/torso-electronics-updates-s4-sampler-14gb-storage-redesigned-controls/",
+   "slug": "torso-electronics-s4-2026-revision"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hardware",
+   "cat": "modular",
+   "title": "Future Retro SWYNX 2",
+   "summary": "A clock hub for mixed setups: four independent MIDI/DIN Sync outputs, MIDI or CV clock in, MIDI-to-CV, USB-C and Ableton Link. Handy for locking vintage drum machines to a DAW; on Kickstarter now.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/future-retro-introduces-swynx-2-sync-hub-with-four-midi-din-outputs/",
+   "slug": "future-retro-swynx-2"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "software",
+   "cat": "hardware",
+   "title": "Roland FANTOM-0 OS 1.50",
+   "summary": "Free firmware for FANTOM-06/07/08 adds Phonograph, Exciter and JD Multi effects, DAW control for Cubase and Studio Pro, and savable templates for the master comp/EQ section.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/roland-fantom-0-update-1-50-adds-new-effects-daw-support/",
+   "slug": "roland-fantom-0-os-1-50"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Marek Dendes CRUX",
+   "summary": "A 16-voice iOS/macOS synth (standalone and AUv3) with three oscillators choosing from wavetable, Plaits/Braids-style, six-op FM, sampler and VA engines, 48 filter models, MPE and built-in effects, for $14.99.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/crux-a-flagship-multi-engine-synthesizer-for-ios-and-macos.html",
+   "slug": "marek-dendes-crux"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "SinTH2 Engine",
+   "summary": "A compact desktop take on the 60-voice SinTH2 synth, keeping the same engine and presets with eight assignable controls and a parameter editor. Due January 2027, price not yet announced.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/sinth2-engine-version-brings-monster-synth-power-to-compact-desktop-format/",
+   "slug": "sinth2-engine"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Conceptual Machines Rhythmica",
+   "summary": "A resynthesis drum plugin that analyses recorded hits and rebuilds them as editable synth layers, with 808/909-style analog voices, a p-lock step sequencer, ratchets and MIDI/WAV export.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/conceptual-machines-rhythmica-resynthesis-drum-machine/",
+   "slug": "conceptual-machines-rhythmica"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Dreadbox Artemis firmware 1.2.0",
+   "summary": "Free update for the Artemis polysynth adding a proper modulation matrix page with MPE sources, two new BBD effects, reworked reverbs, triplet/dotted sync values and a 32-note arpeggiator.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/dreadbox-artemis-gets-new-modulation-matrix-and-bbd-effects-in-firmware-v1-2-0/",
+   "slug": "dreadbox-artemis-firmware-1-2-0"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Waldorf Blofeld Final Orange Edition",
+   "summary": "Waldorf ends Blofeld production with a last run of 600 orange units, desktop and keyboard. Same 25-voice wavetable/VA engine, plus a discounted plugin voucher for buyers this month.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/",
+   "slug": "waldorf-blofeld-final-orange-edition"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Array Sounds Array Studio",
+   "summary": "New 64-track DAW for macOS and Windows with VST3/AU hosting, built-in drum machine, sampler, granular instrument and a video editor, sold as a one-time $99 licence with no subscription.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/array-sounds-introduces-array-studio-daw-creative-suite/",
+   "slug": "array-sounds-array-studio"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Behringer MINI POPS 7",
+   "summary": "An analog remake of the Korg rhythm box Jarre used on Oxygène: 13 voices, a 16-step sequencer, chainable patterns, onboard distortion and nine separate outputs for processing each voice. It costs $229.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/",
+   "pick": true,
+   "slug": "behringer-mini-pops-7"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Bitwig Studio 6.2 (public beta)",
+   "summary": "Bitwig's next update lets notes and clips drive parameter modulation, adds local zplane-powered stem splitting into six parts and ARA 2 for Melodyne-style editing. Beta open to Upgrade Plan users; full release early 2027.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/09/bitwig-studio-6-2-enters-public-beta-event-modulators-stem-separation-ara-2/",
+   "slug": "bitwig-studio-6-2-public-beta"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hardware",
+   "cat": "studio",
+   "title": "Erica Synths Bullfrog Mix",
+   "summary": "A compact four-channel live mixer rounding out the Bullfrog family, with per-channel EQ and cue, built-in delay and BBD-flavoured reverb, a master compressor and a DJ-style filter for jam setups. Around €650 ex VAT.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/09/erica-synths-bullfrog-mix-completes-the-bullfrog-ecosystem/",
+   "slug": "erica-synths-bullfrog-mix"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "software",
+   "cat": "effects",
+   "title": "NoiseAsh Audio Heater 3",
+   "summary": "Channel strip built on neural analog models: 37 saturation flavours, four compressor types and a tube EQ in a reorderable chain, plus an AI assistant suggesting starting settings. VST3/AU/AAX.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/noiseash-audio-releases-heater-3---ai-powered-channel-strip-with-neural-analog-modeling-70475",
+   "slug": "noiseash-audio-heater-3"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "software",
+   "cat": "effects",
+   "title": "091Audio SDDelay",
+   "summary": "Stereo delay with multiband ducking built in, keyed from input, sidechain or itself, plus a Euclidean multi-tap engine up to 32 taps. Handy for rhythmic house and minimal throws without mud.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/091audio-releases-sddelay---delay-with-multi-band-ducking-and-euclidean-multi-tap-vst3-and-au-70473",
+   "slug": "091audio-sddelay"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Audial Synth",
+   "summary": "A free open-source fork of the Vital wavetable synth. Its optional, subscription-based Resynth feature analyses a one-shot sample and returns an editable patch. Handy for rebuilding a reference sound instead of sampling it.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/",
+   "slug": "audial-synth"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Altered Labs 9A9, 8A8, 6A6 & CA-78",
+   "summary": "Four software takes on Roland's 909, 808, 606 and CR-78, each with per-voice drive, step lanes up to 64 steps, swing, randomisers and multi-out. VST3/AU, AUv3, Linux and VCV Rack, about $10 each.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/altered-labs-releases-four-drum-machines-for-ios-desktop-vcv-rack/",
+   "slug": "altered-labs-9a9-8a8-6a6-ca-78"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hardware",
+   "cat": "modular",
+   "title": "Blue Lantern TecXoX, tecDoc, TecWT, TecVox & TecAmbient",
+   "summary": "Five digital Eurorack modules (also in Moog format) packing dozens of engines each: techno drums and synths, 808/909-style percussion, wavetables, speech and ambient chords. Browser demos let you audition before buying; $135 presale.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/blue-lantern-intros-five-new-modules-for-euro-moog-format-that-you-can-try-before-you-buy/",
+   "slug": "blue-lantern-tecxox-tecdoc-tecwt-tecvox-tecambient"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "software",
+   "cat": "effects",
+   "title": "PhotonDSP 3D GammaDelay & 3D WideEngine",
+   "summary": "Two Windows VST3 effects: a tape-style delay that spectrally ducks its repeats away from the dry signal, and a five-band stereo shaper with per-band pan, Haas and detune plus M/S tools and metering.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/photondsp-intros-3d-gammadelay-wideengine-interactive-3d-audio-plugins/",
+   "slug": "photondsp-3d-gammadelay-3d-wideengine"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Tonecraft Tokyo LOCUS WAVE",
+   "summary": "A free wavetable synth for Mac and Windows that places each sound on an animatable stereo/depth XY field, with three oscillators, MPE, a MIDI-exporting sequencer and a landscape-based wavetable generator. $15 Pro expansion.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/tonecraft-tokyo-locus-wave-is-a-free-spatial-wavetable-synth-for-mac-windows/",
+   "slug": "tonecraft-tokyo-locus-wave"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Behringer Polivoks",
+   "summary": "A €219 duophonic analog recreation of the Soviet Polivoks, built with its original designer: two VCOs, the gritty low-pass/band-pass filter, looping envelopes, MIDI and CV, in a Eurorack-mountable case.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html",
+   "slug": "behringer-polivoks"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Warsaw Wave Revolt",
+   "summary": "A debut synth plugin (VST3/AU/LV2) with four generator slots, dual multimode filters, eight modulators in a patch matrix, MSEGs and a multi-FX rack. A free version lets you try it before paying.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html",
+   "slug": "warsaw-wave-revolt"
+  }
+ ]
+}

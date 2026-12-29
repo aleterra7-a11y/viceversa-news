@@ -1,0 +1,319 @@
+{
+ "n": 3,
+ "from": "2026-12-14",
+ "to": "2026-12-20",
+ "count": 31,
+ "items": [
+  {
+   "date": "2026-12-20",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "VirSyn Tera Pro 3.4",
+   "summary": "Free update to the iOS/macOS modular synth adds a sample oscillator that loads your own recordings or Freesound finds, with granular and vintage-sampler modes for textures and lo-fi grit.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/20/virsyn-tera-pro-3-4-sample-oscillator/",
+   "slug": "virsyn-tera-pro-3-4"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Waldorf Lector 2",
+   "summary": "Overhauled vocoder plugin with up to 100 bands and three blendable carriers: an internal synth, a Streichfett string engine or external sidechain. Good for turning drum loops and spoken hooks into tonal layers.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/waldorf-lector-2-vocoder-three-carrier-sources/",
+   "slug": "waldorf-lector-2"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Steinberg Cubasis 3.9",
+   "summary": "Free update for the iOS and Android DAW, adding tape saturation, a MIDI arpeggiator and, on supported Apple devices, separation into as many as six stems. Handy for sketching remixes away from the studio.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-six-part-stem-separation/",
+   "slug": "steinberg-cubasis-3-9"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hardware",
+   "cat": "studio",
+   "title": "SoundForce SFC-5 V3",
+   "summary": "Dedicated USB MIDI controller with 73 knobs and switches laid out for Prophet-5 software, now with a display and two-way sync with Arturia's Prophet-5 V, so plugin patching feels like the real panel.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/soundforce-sfc-5-v3-brings-hands-on-control-to-prophet-5-software-synths/",
+   "slug": "soundforce-sfc-5-v3"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hardware",
+   "cat": "modular",
+   "title": "Electro-Smith Daisy Seed3 Desktop Dev Kit",
+   "summary": "Development board with knobs, switches, audio, MIDI and CV I/O built around the new Daisy Seed3, aimed at producers who want to prototype their own synths, effects or samplers without designing hardware from scratch.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/daisy-seed3-desktop-dev-kit-makes-it-easier-to-build-custom-synths-effects-and-samplers/",
+   "slug": "electro-smith-daisy-seed3-desktop-dev-kit"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "DroloFX x Butterfly Effects Kanopi",
+   "summary": "Stereo pedal pairing two loopers with granular slicing, pitch and reverse control plus onboard effects and MIDI sync; handy for live resampling of synth lines and building evolving textures in time.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/drolofx-kanopi-pedal-combines-two-stereo-loopers-with-granular-effects/",
+   "slug": "drolofx-x-butterfly-effects-kanopi"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Fingerlab Phynth",
+   "summary": "Six-voice, four-operator FM synth for iOS and macOS, standalone or AUv3, where physics modulators such as gravity and bounce drive the sound. Useful for metallic plucks and drifting percussion that never quite repeat.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/fingerlab-phynth-an-fm-synth-for-ios-macos-with-a-physics-and-aphex-twin-twist.html",
+   "slug": "fingerlab-phynth"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Disekt Lab Hiccup",
+   "summary": "Max for Live glitch effect for Live 12 running twelve processors across two 16-step lanes, each with its own length. Automating its four patterns gives quick fills and evolving variation on minimal drum loops.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/18/disekt-lab-hiccup-adds-two-lane-glitch-sequencing-to-ableton-live-12/",
+   "slug": "disekt-lab-hiccup"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Slate Digital Sirocco Rack",
+   "summary": "Creative multi-effect plugin modelled on a pedalboard, with fifteen modules, including a rotary speaker, arranged in series or parallel. MIDI mapping and automation make it practical for hands-on movement on synths and percussion.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/18/slate-digital-introduces-sirocco-rack-creative-effects-plug-in/",
+   "slug": "slate-digital-sirocco-rack"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Red Mirror Audio COVEN",
+   "summary": "Modular soft synth due in January 2027, hosting seven engine types from wavetable to physical modelling that can modulate one another. Morphing between four patch versions suits long, shifting textures and basslines.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/18/red-mirror-audio-coven-combines-seven-synthesis-engines-in-a-modular-software-synth/",
+   "slug": "red-mirror-audio-coven"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Polyend Drums",
+   "summary": "Hybrid drum machine pairing analog and digital engines with sample playback, first shown at Superbooth 2026 and now available. One box can cover punchy kicks, synthetic percussion and sampled hats for house and electro.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/polyend-drums-a-hybrid-drum-machine-a-la-tr-1000-from-poland.html",
+   "pick": true,
+   "slug": "polyend-drums"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Native Instruments Massive XL 2.1",
+   "summary": "Free update bringing MPE to the flagship wavetable synth, plus quicker audio-to-preset generation with stereo sample support and a customisable startup patch. Expressive controllers can now shape basses and leads note by note.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html",
+   "slug": "native-instruments-massive-xl-2-1"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "GS-Music bree6 Four Octaves Edition",
+   "summary": "The six-voice analog polysynth now comes with 49 semi-weighted, aftertouch-equipped keys. Its ladder filter, chorus and delay are unchanged, giving house players more room for two-handed chords and warm pads.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html",
+   "slug": "gs-music-bree6-four-octaves-edition"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "software",
+   "cat": "effects",
+   "title": "SpaceKidLabs ALIAS & FAX",
+   "summary": "Two free open-source plugins: ALIAS builds a synth voice around deliberate sawtooth aliasing, while FAX degrades audio by passing it through a 1-bit image. Quick sources of digital grit for electro and glitchy minimal.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/",
+   "slug": "spacekidlabs-alias-fax"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Nyström Instruments HUM 2",
+   "summary": "Multi-timbral polysynth with several sound engines and generative sequencing, first shown at Superbooth and now shipping; a hands-on box for evolving parts and ambient-leaning grooves.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html",
+   "slug": "nystrom-instruments-hum-2"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Akai MPC OS 3.11",
+   "summary": "Free MPC firmware adding live and sample-based pitch-to-MIDI, automatic kit slicing from loops, fresh drum-machine and supersaw oscillators plus Euclidean sequencing – handy for flipping grooves into editable house patterns.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/16/akai-mpc-os-3-11-pitch-to-midi-new-synthesis-euclidean-sequencing/",
+   "slug": "akai-mpc-os-3-11"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Baby Audio BA-Connect",
+   "summary": "A standalone modular playground with 51 building blocks – sound sources, effects, modulators and MIDI tools – for patching custom instruments or whole arrangements; currently open as a free public beta.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/16/baby-audio-ba-connect-modular-music-making-environment/",
+   "slug": "baby-audio-ba-connect"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Polyend Tracker CE 1.1.0",
+   "summary": "Firmware update for the Tracker CE bringing a new OXIDE synth engine, extra effect plugins and the first community-contributed features, giving the groovebox more sound-design range for minimal and electro sketches.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/polyend-tracker-synth/",
+   "slug": "polyend-tracker-ce-1-1-0"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Rubigo Electric Piano",
+   "summary": "Free, lightweight tine electric piano plugin built on physical modelling rather than samples, in VST3, CLAP and AU – a low-CPU option for deep house chords and soulful keys layers.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/",
+   "slug": "rubigo-electric-piano"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Native Instruments Maschine+ 2.4",
+   "summary": "Free firmware opening the standalone groovebox to Linux VST plugins loaded from SD card, Lua scripting and root access. Adventurous users can extend their DAW-less rig, though unofficial plugins may affect stability.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/native-instruments-maschine-2-4-unlocks-its-system-lets-you-use-custom-vsts-and-more.html",
+   "slug": "native-instruments-maschine-2-4"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Arturia Mix VOCALS",
+   "summary": "Arturia's one-window vocal chain plugin stacks EQ, denoise, dual compressors, de-esser, resonance taming, saturation, doubler and time effects, with genre presets and a live mode for fast vocal toplines.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/arturia-releases-mix-vocals-all-in-one-vocal-processor/",
+   "slug": "arturia-mix-vocals"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Acustica Audio VISTA",
+   "summary": "Free standalone measurement lab for macOS and Windows that profiles plugins and outboard gear across dozens of tests, compares chains side by side and exports data, handy for checking what your saturators really do.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/",
+   "slug": "acustica-audio-vista"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "hardware",
+   "cat": "modular",
+   "title": "Hampshire Electronics Cerberus",
+   "summary": "A 16HP Eurorack voice combining a through-zero SSI2130 analog oscillator with two digital engines offering FM, wavetable or noise, plus filters, onboard effects and a quantizer for complete basslines and leads.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/hampshire-electronics-cerberus-pairs-ssi2130-analog-vco-with-two-digital-engines/",
+   "slug": "hampshire-electronics-cerberus"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Keepsake Cartridge",
+   "summary": "Inexpensive Mac drum plugin with four glitchy voices built from tiny sample slices, bitcrushing, one-bit noise and ring mod, plus a tempo-synced buffer for randomised, lo-fi percussion in minimal grooves.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/keepsake-cartridge-is-a-four-voice-glitch-drum-synth-for-mac/",
+   "slug": "keepsake-cartridge"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Supercritical Redshift 6 firmware 2.0",
+   "summary": "A free OS upgrade gives the Redshift 6 polysynth a phase-driven Delta Wave oscillator engine and a rebuilt preset browser with tags and filters, widening its palette beyond classic analog-style tones.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/supercritical-redshift-6-firmware-update-2-0-delta-wave/",
+   "slug": "supercritical-redshift-6-firmware-2-0"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Audio Hertz Mo.pre",
+   "summary": "Pedal-inspired plugin pairing neural-modelled overdrive with a resonant ladder filter, plus tone control and auto gain. A fast way to add bite and movement to basslines, drum loops and acid parts while keeping levels matched.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599",
+   "slug": "audio-hertz-mo-pre"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Modbap Tape Theory",
+   "summary": "A tape-degradation plug-in where one main control takes audio from clean playback to heavily worn VHS, cassette or reel-to-reel character, with bias and noise controls. Handy for lo-fi grit on drums and pads.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/modbap-tape-theory-brings-vhs-cassette-and-reel-to-reel-wear-into-a-plug-in/",
+   "slug": "modbap-tape-theory"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Universal Audio UA Universe",
+   "summary": "Now in public beta, this platform lets LUNA users create, share and install community-made Add-Ons that extend the free DAW and work alongside installed plug-ins. Worth watching if LUNA is part of your setup.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/universal-audio-opens-luna-to-community-built-tools-with-ua-universe/",
+   "slug": "universal-audio-ua-universe"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Mirak Audio Atoma",
+   "summary": "A Mac/Windows modular canvas with 45 built-in instruments, sequencers and effects, plus third-party plugin hosting, binaural spatial processing and four-scene morphing. Interesting for evolving, spatial sound design beyond a linear chain.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/atoma-is-a-new-modular-spatial-workstation-plugin-suite-for-mac-windows/",
+   "slug": "mirak-audio-atoma"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Boberg 700",
+   "summary": "A macOS instrument recreating Buchla's rare 1987 Buchla 700 digital synth, offering FM, Chebyshev waveshaping, multitimbral control and a complex sequencer. A route to unusual metallic and evolving timbres without hunting vintage hardware.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/",
+   "slug": "boberg-700"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "hardware",
+   "cat": "studio",
+   "title": "Light Reft OCTOPUS",
+   "summary": "A MIDI interface and hub with eight independent DIN outputs, two USB-C ports switchable between host and device, and a standalone splitter mode. Useful for clocking and sequencing a hardware rig without a computer.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/light-reft-octopus-eight-port-midi-interface-usb-hub/",
+   "slug": "light-reft-octopus"
+  }
+ ]
+}

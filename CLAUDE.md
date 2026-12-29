@@ -17,12 +17,20 @@ Goal: keep `news.json` fresh for the viceversa site's News page
 4. For each item write:
    - `date`: publication/announcement date, YYYY-MM-DD (only if you can see it; otherwise skip the item)
    - `kind`: "software" or "hardware"
+   - `cat`: the magazine section, one of
+     "instruments" (soft synths, samplers, drum plug-ins), "effects" (effects, mixing and mastering plug-ins),
+     "hardware" (synths, drum machines, grooveboxes, pedals and their firmware), "modular" (Eurorack and clocks/CV),
+     "studio" (DAWs, controllers, mixers, recorders, utilities)
    - `title`: maker + product, e.g. "Arturia Pigments 7"
    - `summary`: 20–35 words in ENGLISH, written in your own words. Never copy or closely mirror
      the article's sentences, no quotes. Say what it is and why a producer would care.
    - `source`: publication name; `url`: link to the article (https)
+   - `pick`: true only for the cover story of the week (the item minimal/house/electro producers would care about most).
+     One per week, Monday to Sunday: if a clearly better one arrives, move `pick` to it.
 5. Put new items first, keep the newest 60 overall, set `updated` to today (Europe/Rome).
-6. Validate the JSON (`python3 -m json.tool news.json`), commit "News YYYY-MM-DD", push to main.
+6. Run `python3 issues.py`: it files every item in its weekly issue (`issues/<n>.json`, never deleted) and
+   rebuilds `issues/index.json`, which the site reads. Fix anything it reports as skipped or guessed, then run it again.
+7. Validate the JSON (`python3 -m json.tool news.json`), commit everything (news.json and issues/) "News YYYY-MM-DD", push to main.
    If nothing new is worth adding, change nothing and don't commit.
 
 Do not touch any other repository. Do not send messages or notifications.

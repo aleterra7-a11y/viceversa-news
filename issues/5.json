@@ -1,0 +1,49 @@
+{
+ "n": 5,
+ "from": "2026-12-28",
+ "to": "2027-01-03",
+ "count": 4,
+ "items": [
+  {
+   "date": "2026-12-28",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Hens Hensen SyncTune",
+   "summary": "Upcoming ARA plug-in that analyses several vocal takes at once, lines up their pitch and syllable timing, and speeds up comping and tuning inside Live 12, Logic, Bitwig, Cubase and REAPER.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/",
+   "pick": true,
+   "slug": "hens-hensen-synctune"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "PRO-8000 firmware for Behringer PRO-800",
+   "summary": "Free, unofficial replacement firmware turning the PRO-800 into a bi-timbral synth with MPE, a 16-slot mod matrix, a 64-step sequencer with ratchets and probability, and a WebMIDI editor. Experimental: back up first.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/28/free-alternative-firmware-brings-new-features-to-behringers-pro-800-synth/",
+   "slug": "pro-8000-firmware-for-behringer-pro-800"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Lihuel Sosa TR-8S Sample Manager",
+   "summary": "Free browser tool for the Roland TR-8S that loads samples over USB without pulling the SD card, batch-converts and trims them, and backs up or reorganises kits and patterns locally.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/28/free-browser-tool-manages-roland-tr-8s-samples-kits-patterns-over-usb/",
+   "slug": "lihuel-sosa-tr-8s-sample-manager"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Pianni Orphea",
+   "summary": "Pocket 13-key polyphonic keyboard in development, with octave shifting, built-in speaker and sampled sounds, plus USB-C MIDI in and out, so it doubles as a tiny sketchpad controller for your DAW.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/28/pianni-orphea-is-a-compact-13-key-pocket-piano-with-built-in-sound-and-midi/",
+   "slug": "pianni-orphea"
+  }
+ ]
+}

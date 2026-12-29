@@ -1,0 +1,329 @@
+{
+ "n": 1,
+ "from": "2026-11-30",
+ "to": "2026-12-06",
+ "count": 32,
+ "items": [
+  {
+   "date": "2026-12-05",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "ASM Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
+   "summary": "A gold, 300-unit run of the 73-key Hydrasynth Deluxe made with Jean-Michel Jarre, loaded with patches rebuilt from the Oxygène stems; same dual-engine, poly-aftertouch wavemorphing core underneath.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/asm-announces-hydrasynth-deluxe-oxygene-50th-anniversary-edition/",
+   "slug": "asm-hydrasynth-deluxe-oxygene-50th-anniversary-edition"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Audio Modeling SWAM Percussion Designer",
+   "summary": "Physical-modelling percussion plugin that synthesises every hit from exciters, modal filters and resonators instead of samples, so rolls and flams respond naturally. Handy for organic, non-repeating minimal and house percussion.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/audio-modeling-swam-percussion-designer-uses-physical-modeling-to-create-percussion/",
+   "slug": "audio-modeling-swam-percussion-designer"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "software",
+   "cat": "hardware",
+   "title": "Groove OS 3.0 for M-VAVE FM-1",
+   "summary": "Alternative firmware that turns the cheap FM-1 keyboard into a standalone eight-track groovebox with scenes, song mode and a perform layout, plus an iPad companion for mixing, AUv3 effects and stem export.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/groove-os-3-0-turns-m-vave-fm-1-into-a-standalone-groovebox-with-optional-ipad-screen/",
+   "slug": "groove-os-3-0-for-m-vave-fm-1"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "AudioKit Pro Super C80",
+   "summary": "A two-layer polysynth for iPhone, iPad and Mac modelled on the CS-80 spirit, with MPE, poly aftertouch, microtuning, arpeggiator and step sequencer; runs standalone or as AUv3 inside Logic and other hosts.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/04/super-c80-brings-cs-80-inspired-polyphonic-synthesis-to-iphone-ipad-and-mac/",
+   "slug": "audiokit-pro-super-c80"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Audiofile Engineering SoundEdit 1.4",
+   "summary": "The macOS audio editor gains an editable spectrogram with brush and lasso tools, plus click and dropout repair and multichannel recording — useful for cleaning field recordings and samples before they hit the mix.",
+   "source": "KVR Audio",
+   "url": "https://kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362",
+   "slug": "audiofile-engineering-soundedit-1-4"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Sinevibes Malfunction v3",
+   "summary": "Sinevibes rebuilds its circuit-bending filter with oversampling, a five-mode state-variable filter up to 48 dB/oct and two synced LFOs, ideal for glitchy textures on minimal percussion and synth lines.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html",
+   "slug": "sinevibes-malfunction-v3"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Kymatika Sounds Astra Fields",
+   "summary": "An ambient looper/delay modelled on the SOMA Cosmos idea: up to four drifting, out-of-sync playheads smear loops into evolving textures, with ducking, filters and width controls. VST3/AU/standalone for $19, plus iOS AUv3.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/kymatika-sounds-astra-fields-an-ambient-looper-delay-plugin-inspired-by-the-soma-cosmos.html",
+   "slug": "kymatika-sounds-astra-fields"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Isla Electronics VANIX",
+   "summary": "Isla Electronics has released VANIX, billed as the first software emulation of Yamaha's AN1X virtual-analog synth, a late-90s favourite for fat basses and trance-era leads that was long missing from plugin form.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/isla-electronics-vanix.html",
+   "slug": "isla-electronics-vanix"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "The Usual Suspects JADE",
+   "summary": "A free emulator of Roland's JD-990 Super JD rack from The Usual Suspects, released alongside a free set of Roland and BOSS effects emulators. Worth grabbing for classic 90s digital pads, stabs and house textures.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/the-usual-suspects-jade-a-free-roland-jd-990-super-jd-synthesizer-simulator.html",
+   "slug": "the-usual-suspects-jade"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "hardware",
+   "cat": "modular",
+   "title": "Behringer Enigma",
+   "summary": "Behringer's Eurorack take on the Buchla Music Easel 208 has entered production at around $399, putting West Coast complex oscillator and low-pass gate sounds within reach of modular users on a budget.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-enigma-a-399-buchla-easel-208-synthesizer-clone-replica-for-eurorack.html",
+   "slug": "behringer-enigma"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Terminal VST Instant 8",
+   "summary": "An eight-track drum sampler and step sequencer aimed squarely at techno: each lane takes a one-shot, an FM voice or transient-sliced loop chunks, making quick work of hypnotic, loop-based grooves. VST3/AU, Mac and Windows.",
+   "source": "KVR Audio",
+   "url": "https://kvraudio.com/news/terminal-vst-releases-instant-8---techno-focused-sampler-and-sequencer-vst3-and-au-70336",
+   "slug": "terminal-vst-instant-8"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "software",
+   "cat": "effects",
+   "title": "DSPTone DioDrive 1.1.5 & Polyresonator 1.1.7",
+   "summary": "Free updates for two DSPTone effects: the DioDrive saturator gains selectable 2x–16x oversampling plus pre/post filtering, while Polyresonator adds per-band panning, a drive stage and a post high-cut for taming harsh resonances.",
+   "source": "KVR Audio",
+   "url": "https://kvraudio.com/news/dsptone-updates-diodrive-and-polyresonator-plugins-70352",
+   "slug": "dsptone-diodrive-1-1-5-polyresonator-1-1-7"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Fanan Team Zodiak",
+   "summary": "Free live groovebox plugin with a ReBirth-style feel: eight channels that each host any instrument plugin, 32 patterns per channel and a node-based effects chain, aimed at jamming loops in real time.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365",
+   "slug": "fanan-team-zodiak"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "u-he Tyrell Pro",
+   "summary": "u-he announces a rewritten, more powerful sibling of its free Tyrell N6 subtractive synth, loading nearly all old N6 patches; a free public beta starts by mid-December, with an intro offer.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html",
+   "pick": true,
+   "slug": "u-he-tyrell-pro"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Noisebud Black Box",
+   "summary": "Former Patreon-only mastering processor goes public for Mac and Windows: it analyses the mix for a starting point, lets you dial processing amount by ear and offers loudness-matched before/after comparison.",
+   "source": "KVR Audio",
+   "url": "https://kvraudio.com/news/noisebud-releases-black-box-mastering-system-for-windows-and-macos-70340",
+   "slug": "noisebud-black-box"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Xfer Records Shrub (M-Vave FM-1)",
+   "summary": "Xfer's Shrub firmware, a compact Serum-style engine for the M-Vave FM-1, grows up: it now adds a drum synth, 16-voice polyphony and USB host support, turning a cheap box into a serious sketchpad.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html",
+   "slug": "xfer-records-shrub-m-vave-fm-1"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Uwyn LinnStrument",
+   "summary": "Geert Bevin's LinnStrument arrives as an AUv3 instrument and MIDI plugin for iOS and macOS, with a virtual 16x8 pad grid and the hardware's step sequencer, giving expressive playing for $9.99.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/uwyn-linnstrument-brings-roger-linn-s-expressive-midi-controller-to-ios-and-macos.html",
+   "slug": "uwyn-linnstrument"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Sonicbits Exakt 1.4",
+   "summary": "Free update to the four-operator FM synth adds per-note MPE expression, a CLAP version and new presets, plus better loading of classic Yamaha TX81Z/DX100 SysEx banks for vintage FM bass and bells.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/01/sonicbits-exakt-1-4-mpe-clap/",
+   "slug": "sonicbits-exakt-1-4"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Silicon Antiques Mellt FM-1, Tant KS-2, Tonnau WT-3",
+   "summary": "Three free Apple Silicon synths (FM, Karplus-Strong and wavetable) share a VCS3-style pin-matrix for patching modulation, a playful way to build plucks, metallic tones and evolving pads.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/01/silicon-antiques-intros-three-free-synths-with-vcs3-style-pin-matrix-modulation/",
+   "slug": "silicon-antiques-mellt-fm-1-tant-ks-2-tonnau-wt-3"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Telepathic Instruments Orchid V",
+   "summary": "The plugin edition of the Orchid chord synth brings its one-finger chord engine and sound design into the DAW as VST3/AU or standalone, handy for sketching pads and progressions in house and electronica.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/telepathic-instruments-orchid-synth/",
+   "slug": "telepathic-instruments-orchid-v"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Synth Palace The Synth Palace",
+   "summary": "Free instrument bundling nine vintage-flavoured synth engines, playable three at a time as layers or keyboard splits, with built-in effects and a MIDI idea generator. Easy retro pads and leads at zero cost.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/30/the-synth-palace-combines-nine-vintage-inspired-synths-in-one-plugin/",
+   "slug": "synth-palace-the-synth-palace"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Newfangled Audio Obliterate 2",
+   "summary": "Newfangled's free distorting filter gets a big upgrade: six drive flavours, noise sources, a warping reverb and morphing modulation. Great for gritty basslines, aggressive electro textures and resampled FX.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/newfangled-audio-releases-obliterate-v2-0-70280",
+   "slug": "newfangled-audio-obliterate-2"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "software",
+   "cat": "studio",
+   "title": "The Zooo SonicSoup",
+   "summary": "Mac sound-design tool that breeds new sounds by mutating and selecting from plugin parameters, samples or audio, then lets you drag results straight into the DAW. Handy when presets feel stale.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/the-zooo-releases-sonicsoup---sound-design-tool-based-on-evolution-theory-70276",
+   "slug": "the-zooo-sonicsoup"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Kodamo EssenceFM 8.0b",
+   "summary": "Free firmware for the EssenceFM desktop synth reworks the FM engine, adds a steeper filter and four new effects, plus better modulation and tighter MIDI sync for its sequencer.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/30/kodamo-essencefm-8-0b-firmware-update/",
+   "slug": "kodamo-essencefm-8-0b"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "hardware",
+   "cat": "modular",
+   "title": "ALM Bits Happen",
+   "summary": "A Eurorack wavetable oscillator and modulator with no CPU: an analog VCO core drives 8-bit waves read from swappable EPROMs, for gritty lo-fi timbres and modulation in a modular rig.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/alm-bits-happen-a-digital-wavetable-oscillator-driven-by-an-analog-vco.html",
+   "slug": "alm-bits-happen"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Sinevibes Robotizer 2",
+   "summary": "The second version of this tempo-synced repeater blends step-sequenced repeats with randomised stutters, an easy way to add glitchy movement and variation to drum loops and minimal grooves.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/30/sinevibes-robotizer-v2/",
+   "slug": "sinevibes-robotizer-2"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "software",
+   "cat": "effects",
+   "title": "DataMind Audio Zeelay",
+   "summary": "Synth and effect plugin for Mac and Windows built on four cross-fed delay lines per voice, morphing from synced echoes to tuned resonances, with up to 16 voices for metallic, evolving tones.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/30/datamind-audio-zeelay-cross-feedback-delay-synth/",
+   "slug": "datamind-audio-zeelay"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "software",
+   "cat": "studio",
+   "title": "Sting acid sequencer",
+   "summary": "Algorithmic sequencer for iPhone and iPad that generates acid lines, arps, basslines and counterpoint, running as AUv3 with MIDI out, Ableton Link and Launchpad support to drive synths.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/30/sting-algorithmic-acid-sequencer-ios/",
+   "slug": "sting-acid-sequencer"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "All The Machines UN/T-02",
+   "summary": "Semi-modular FM drum machine plugin: six four-operator voices, patch-cord modulation and a Euclidean, polymetric sequencer. Ideal for clicky minimal percussion and metallic electro hits, in VST3, AU and CLAP.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/27/all-the-machines-releases-un-t-02-semi-modular-fm-drum-machine/",
+   "slug": "all-the-machines-un-t-02"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "software",
+   "cat": "effects",
+   "title": "Sbrauser Audio Plissken",
+   "summary": "Mac-only tube/FET saturator paired with filters and a syncable LFO, so drive and tone can move in time with the track. Useful for adding motion and warmth to synths, drums and buses.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/sbrauser-audio-releases-plissken---the-modurator-70184",
+   "slug": "sbrauser-audio-plissken"
+  },
+  {
+   "date": "2026-11-01",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "discoDSP OB-Xd 4",
+   "summary": "The free-spirited Oberheim clone grows up: version 4 is rebuilt around a real OB-X8 and ships with a librarian for the hardware synth. Retromulator 2.4 lands alongside it.",
+   "source": "discoDSP",
+   "url": "https://www.discodsp.com/news/archive",
+   "slug": "discodsp-ob-xd-4"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Native Instruments Massive XL",
+   "summary": "The successor to Massive X and NI's first big synth since the inMusic takeover: over a hundred new wavetables, reworked modulation and new sound-design tools.",
+   "source": "MusicTech",
+   "url": "https://musictech.com/news/gear/native-instruments-massive-xl-everything-you-need-to-know/",
+   "slug": "native-instruments-massive-xl"
+  }
+ ]
+}

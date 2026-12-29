@@ -7,7 +7,9 @@
       "title": "Hens Hensen SyncTune",
       "summary": "Upcoming ARA plug-in that analyses several vocal takes at once, lines up their pitch and syllable timing, and speeds up comping and tuning inside Live 12, Logic, Bitwig, Cubase and REAPER.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/"
+      "url": "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/",
+      "cat": "effects",
+      "pick": true
     },
     {
       "date": "2026-12-28",
@@ -15,7 +17,8 @@
       "title": "PRO-8000 firmware for Behringer PRO-800",
       "summary": "Free, unofficial replacement firmware turning the PRO-800 into a bi-timbral synth with MPE, a 16-slot mod matrix, a 64-step sequencer with ratchets and probability, and a WebMIDI editor. Experimental: back up first.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/28/free-alternative-firmware-brings-new-features-to-behringers-pro-800-synth/"
+      "url": "https://www.synthtopia.com/content/2026/12/28/free-alternative-firmware-brings-new-features-to-behringers-pro-800-synth/",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-28",
@@ -23,7 +26,8 @@
       "title": "Lihuel Sosa TR-8S Sample Manager",
       "summary": "Free browser tool for the Roland TR-8S that loads samples over USB without pulling the SD card, batch-converts and trims them, and backs up or reorganises kits and patterns locally.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/28/free-browser-tool-manages-roland-tr-8s-samples-kits-patterns-over-usb/"
+      "url": "https://www.synthtopia.com/content/2026/12/28/free-browser-tool-manages-roland-tr-8s-samples-kits-patterns-over-usb/",
+      "cat": "studio"
     },
     {
       "date": "2026-12-28",
@@ -31,7 +35,8 @@
       "title": "Pianni Orphea",
       "summary": "Pocket 13-key polyphonic keyboard in development, with octave shifting, built-in speaker and sampled sounds, plus USB-C MIDI in and out, so it doubles as a tiny sketchpad controller for your DAW.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/28/pianni-orphea-is-a-compact-13-key-pocket-piano-with-built-in-sound-and-midi/"
+      "url": "https://www.synthtopia.com/content/2026/12/28/pianni-orphea-is-a-compact-13-key-pocket-piano-with-built-in-sound-and-midi/",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-27",
@@ -39,7 +44,8 @@
       "title": "Befaco ARK 1.1",
       "summary": "Befaco's 16-track Eurorack groovebox gets fresh synth engines in its 1.1 update and moves to open-source firmware, so modular users can expect community tweaks on top of its sampling and sequencing.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/befaco-ark-a-eurorack-groovebox-with-synths-samples-and-sequencing.html"
+      "url": "https://synthanatomy.com/2026/12/befaco-ark-a-eurorack-groovebox-with-synths-samples-and-sequencing.html",
+      "cat": "modular"
     },
     {
       "date": "2026-12-27",
@@ -47,7 +53,8 @@
       "title": "Bespoke 1.3.0",
       "summary": "The free open-source modular environment for Mac, Windows and Linux adds Euclidean, rhythm and dot sequencers plus a control recorder, and still hosts VST3 and LV2 plugins inside its patchable canvas.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/27/free-bespoke-virtual-modular-synthesizer-for-linux-mac-windows/"
+      "url": "https://www.synthtopia.com/content/2026/12/27/free-bespoke-virtual-modular-synthesizer-for-linux-mac-windows/",
+      "cat": "studio"
     },
     {
       "date": "2026-12-26",
@@ -55,7 +62,8 @@
       "title": "BLEASS Spectral Gate",
       "summary": "A free gate that opens and closes per frequency band rather than across the whole signal, with mid/side handling and external sidechain input, handy for cleaning drum bleed or carving rhythmic textures.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/26/bleass-releases-free-spectral-gate-plugin-for-mac-windows-linux/"
+      "url": "https://www.synthtopia.com/content/2026/12/26/bleass-releases-free-spectral-gate-plugin-for-mac-windows-linux/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-26",
@@ -63,7 +71,8 @@
       "title": "Faderfox Christa",
       "summary": "Faderfox's new flagship MIDI controller packs 82 freely assignable knobs into one unit, a hands-on option for producers who want deep control over plugin parameters or a hardware rack.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html"
+      "url": "https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html",
+      "cat": "studio"
     },
     {
       "date": "2026-12-26",
@@ -71,7 +80,8 @@
       "title": "Behringer Pro-VS Mini 3.0",
       "summary": "Firmware 3.0 turns the compact hybrid vector synth into something broader by adding four-operator FM synthesis alongside new built-in effects, a free upgrade for existing owners.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/behringer-pro-vs-mini-3-0-new-update-supercharges-it-with-4op-fm-new-effects-and-more.html"
+      "url": "https://synthanatomy.com/2026/12/behringer-pro-vs-mini-3-0-new-update-supercharges-it-with-4op-fm-new-effects-and-more.html",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-25",
@@ -79,7 +89,8 @@
       "title": "touski SauceBloom",
       "summary": "An effect rack for loops and samples that chains up to 15 processors from a pool of 25, all morphed from a single XY pad, aimed at fast sample mangling; VST3/AU, $59.",
       "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/touski-releases-saucebloom---effect-rack-for-loops-and-samples-70841"
+      "url": "https://www.kvraudio.com/news/touski-releases-saucebloom---effect-rack-for-loops-and-samples-70841",
+      "cat": "effects"
     },
     {
       "date": "2026-12-25",
@@ -87,7 +98,8 @@
       "title": "Rave Generation MOD-3",
       "summary": "A software take on the classic 303 acid bassline box, extended with deeper modulation, stereo voicing, a MIDI pattern generator and a built-in filter effect for squelchy minimal and electro lines.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/25/rave-generation-mod-3-recreates-the-tb-303-with-expanded-acid-synth-features/"
+      "url": "https://www.synthtopia.com/content/2026/12/25/rave-generation-mod-3-recreates-the-tb-303-with-expanded-acid-synth-features/",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-25",
@@ -95,7 +107,8 @@
       "title": "Focão Plugins free effects bundle",
       "summary": "Four free Mac and Windows effects: two EQs, a lookahead true-peak limiter and an 8x-oversampled clipper. Handy zero-cost tools for controlling transients and ceilings on drum buses and masters.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/25/focao-plugins-releases-four-free-audio-effects-for-mac-windows/"
+      "url": "https://www.synthtopia.com/content/2026/12/25/focao-plugins-releases-four-free-audio-effects-for-mac-windows/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-25",
@@ -103,7 +116,8 @@
       "title": "Sinevibes Rerun 3",
       "summary": "Rewritten version of the self-randomizing audio repeater, now able to randomize seven parameters and available as AU, VST3 and AAX. Good for glitchy stutters and evolving rhythmic variations on loops.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/25/sinevibes-rerun-v3-adds-seven-way-randomization-to-its-audio-repeater/"
+      "url": "https://www.synthtopia.com/content/2026/12/25/sinevibes-rerun-v3-adds-seven-way-randomization-to-its-audio-repeater/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-25",
@@ -111,7 +125,8 @@
       "title": "Darwin's Cat Shimmer",
       "summary": "Free shimmer reverb for macOS, Windows and Linux that layers pitch-shifted tails, with freeze, ducking and bloom controls. Useful for wide ambient pads and breakdown washes that stay out of the kick's way.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/25/free-reverb-effect-darwins-cat-shimmer/"
+      "url": "https://www.synthtopia.com/content/2026/12/25/free-reverb-effect-darwins-cat-shimmer/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-24",
@@ -119,39 +134,8 @@
       "title": "Paulk Soundworks Carrier Synth",
       "summary": "Four-operator FM instrument for macOS and Windows that fits everything on one screen, with ten visualised algorithms, performance macros and 128 presets. A quick route to metallic percussion and FM basses.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/24/paulk-soundworks-carrier-synth-puts-four-operator-fm-synthesis-on-one-screen/"
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "software",
-      "title": "Crema DSP 9 Bar",
-      "summary": "A reference-style mix analyzer for Windows and macOS that checks your tonal balance against 11 genre curves or your own reference tracks, with a Tonal Match function. Useful as a quick sanity check before mastering.",
-      "source": "Rekkerd.org",
-      "url": "https://rekkerd.org/2026-52-round-up-granular-synth-spectral-delay-virtual-erhu-more/"
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "software",
-      "title": "Jowsie's Plugins LadderDrive",
-      "summary": "Free, open-source overdrive modelled on the Moog MF Drive, pairing analog-style saturation with a resonant ladder filter, tone control and LFO. Runs as VST3, AU, AAX, LV2 or standalone on all three desktop platforms.",
-      "source": "Rekkerd.org",
-      "url": "https://rekkerd.org/2026-52-round-up-granular-synth-spectral-delay-virtual-erhu-more/"
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "software",
-      "title": "LIQR",
-      "summary": "Wavetable plus granular synth for Windows, macOS and Linux with a usable free tier of 100 presets; paid editions unlock more. A fresh source of evolving pads and textured leads for minimal or house.",
-      "source": "Rekkerd.org",
-      "url": "https://rekkerd.org/2026-52-round-up-granular-synth-spectral-delay-virtual-erhu-more/"
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "software",
-      "title": "Alaudra Featherbreath",
-      "summary": "Vocal utility that finds the breaths between phrases and lowers them automatically, sparing you tedious clip-gain edits. Ships as VST3, AU and standalone, plus CLAP in the Max edition.",
-      "source": "Rekkerd.org",
-      "url": "https://rekkerd.org/2026-52-round-up-granular-synth-spectral-delay-virtual-erhu-more/"
+      "url": "https://www.synthtopia.com/content/2026/12/24/paulk-soundworks-carrier-synth-puts-four-operator-fm-synthesis-on-one-screen/",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-24",
@@ -159,7 +143,8 @@
       "title": "Xfer Records Shrub",
       "summary": "Steve Duda's compact, Serum-derived wavetable synth, first issued as free firmware in November, now runs free as a plugin on macOS, Windows and Linux, with iOS planned. A no-cost source of modern basses and leads.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html"
+      "url": "https://synthanatomy.com/2026/12/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-24",
@@ -167,7 +152,8 @@
       "title": "KV331 Audio Synthmaster 3.5",
       "summary": "Version 3.5 of Synthmaster 3 is out, rebuilding the signal path in full stereo and introducing a redesigned, user-customisable interface, which should make sound design and wide pads in this versatile synth noticeably easier.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/kv331-audio-synthmaster-3-major-update-with-more-features-and-modularity.html"
+      "url": "https://synthanatomy.com/2026/12/kv331-audio-synthmaster-3-major-update-with-more-features-and-modularity.html",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-24",
@@ -175,7 +161,8 @@
       "title": "Reveal Sound Spire 1.5.5",
       "summary": "A free update for owners of the popular Spire synth adds wavetable oscillators and an MSEG mode for its LFOs, giving the classic trance and house workhorse far more movement and timbral range.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html"
+      "url": "https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-24",
@@ -183,7 +170,8 @@
       "title": "Full Bucket Music Subverb",
       "summary": "New free reverb for macOS and Windows aimed at grainy, lo-fi tails rather than pristine halls. Handy for adding dusty character to minimal percussion, chords and vocal chops without spending anything.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html"
+      "url": "https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html",
+      "cat": "effects"
     },
     {
       "date": "2026-12-23",
@@ -191,7 +179,9 @@
       "title": "Surge XT 1.4.0",
       "summary": "The open-source Surge XT synth reaches version 1.4.0, a major feature release for macOS, Windows and Linux. Still completely free, it remains one of the deepest no-cost hybrid synths for electronic production.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/surge-xt-1-4-0-free-flagship-synth-plugin-gets-a-major-feature-update.html"
+      "url": "https://synthanatomy.com/2026/12/surge-xt-1-4-0-free-flagship-synth-plugin-gets-a-major-feature-update.html",
+      "cat": "instruments",
+      "pick": true
     },
     {
       "date": "2026-12-21",
@@ -199,7 +189,8 @@
       "title": "Templo Devices 4 Track",
       "summary": "Portastudio-style portable recorder capturing four mono tracks at 24-bit/48 kHz to SD, with analog preamps, EQ, compander, varispeed, reverse, tape warble, looper mode and USB-C audio interface duty. Pre-orders open, shipping expected August 2027.",
       "source": "MusicRadar",
-      "url": "https://www.musicradar.com/music-tech/templo-devices-4-track-is-a-vintage-inspired-multitrack-recorder-with-portastudio-vibes"
+      "url": "https://www.musicradar.com/music-tech/templo-devices-4-track-is-a-vintage-inspired-multitrack-recorder-with-portastudio-vibes",
+      "cat": "studio"
     },
     {
       "date": "2026-12-23",
@@ -207,7 +198,8 @@
       "title": "Behringer Mutator",
       "summary": "Behringer's long-promised take on the Mutronics Mutator is finally up for pre-order: a stereo analog filter in Eurorack format, ideal for envelope-followed sweeps and squelchy movement on drums, basses and full loops.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/behringer-mutator.html"
+      "url": "https://synthanatomy.com/2026/12/behringer-mutator.html",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-23",
@@ -215,7 +207,8 @@
       "title": "Studiologic SuperSledge",
       "summary": "The yellow Studiologic Sledge returns as a software instrument for macOS, Windows, Linux and iOS, giving producers that hardware's punchy virtual-analog character inside the DAW without needing the keyboard itself.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/studiologic-supersledge-the-yellow-sledge-synthesizer-lives-on-in-software.html"
+      "url": "https://synthanatomy.com/2026/12/studiologic-supersledge-the-yellow-sledge-synthesizer-lives-on-in-software.html",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-23",
@@ -223,7 +216,8 @@
       "title": "ixox preenFM3 firmware 2.0",
       "summary": "A major free firmware for the open-source preenFM3 desktop synth adds multiple layers and several synthesis engines beyond FM, turning an affordable DIY-friendly box into a far more versatile multitimbral sound source.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/ixox-preenfm3-firmware-2-0-from-an-fm-synth-to-a-multi-layer-multi-engine-open-powerhouse.html"
+      "url": "https://synthanatomy.com/2026/12/ixox-preenfm3-firmware-2-0-from-an-fm-synth-to-a-multi-layer-multi-engine-open-powerhouse.html",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-22",
@@ -231,7 +225,8 @@
       "title": "Low Hiss Systems eSPi Mini",
       "summary": "French maker Low Hiss Systems previews a compact, battery-powered, open-design clone of the E-mu SP-1200, aiming for that gritty 12-bit drum sampling crunch at a price below $1000.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html"
+      "url": "https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-21",
@@ -239,7 +234,8 @@
       "title": "Audiothingies MicroMonsta 2 firmware 3.1",
       "summary": "The bi-timbral MicroMonsta 2 desktop synth gets a firmware update that lets you load your own wavetables and adds two delay effects, expanding a small, three-oscillator digital box for pads, leads and basses.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html"
+      "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-22",
@@ -247,7 +243,8 @@
       "title": "DenverSynthLabs SUPER-80",
       "summary": "A plugin take on Roland's MKS-80 Super Jupiter, built with Charlie Clouser: swappable filter models, original SysEx patch loading, step-snapshot sequencer and built-in chorus, drive and delay. VST3/AU/standalone, introductory $50.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/22/super-80-recreates-the-roland-mks-80-super-jupiter-in-a-plugin/"
+      "url": "https://www.synthtopia.com/content/2026/12/22/super-80-recreates-the-roland-mks-80-super-jupiter-in-a-plugin/",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-22",
@@ -255,7 +252,8 @@
       "title": "Conte Audio Lab Matrix 6000 for M-VAVE FM-1",
       "summary": "Free open-source firmware that turns the budget M-VAVE FM-1 into a six-voice Oberheim Matrix-style analog-modelled poly, with a 10-slot mod matrix, Matrix SysEx import, Euclidean sequencer and Ableton Link over Wi-Fi.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/22/matrix-6000-adds-oberheim-matrix-style-synthesis-to-the-m-vave-fm-1/"
+      "url": "https://www.synthtopia.com/content/2026/12/22/matrix-6000-adds-oberheim-matrix-style-synthesis-to-the-m-vave-fm-1/",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-22",
@@ -263,7 +261,8 @@
       "title": "Acustica Audio BOY-8",
       "summary": "Acustica's new synth plugin for macOS and Windows models the eight-voice Oberheim OB polysynths from 1979, aiming at the fat, brassy analog pads and leads that defined classic synth-pop and house.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/acustica-audio-boy-8-an-emulation-of-oberheim-s-iconic-8-voice-ob-synths.html"
+      "url": "https://synthanatomy.com/2026/12/acustica-audio-boy-8-an-emulation-of-oberheim-s-iconic-8-voice-ob-synths.html",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-22",
@@ -271,7 +270,8 @@
       "title": "Luke Bradford Waveboard 2.1",
       "summary": "The touch-patched modular synth app now lets you play its 30 built-in instruments on iPhone, while patch building stays on iPad. Ten instruments are free; a one-time unlock adds the rest plus WAV recording.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/22/waveboard-modular-synth-now-plays-on-iphone/"
+      "url": "https://www.synthtopia.com/content/2026/12/22/waveboard-modular-synth-now-plays-on-iphone/",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-21",
@@ -279,7 +279,8 @@
       "title": "Monocle Instruments Sors",
       "summary": "Four-voice West Coast semi-modular synth plugin with a wavefolding complex oscillator, modeled vactrol low-pass gates, patch bay and MPE, handy for plucky, organic percussive tones in minimal and electro.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/21/monocle-instruments-intros-sors-a-semi-modular-west-coast-software-synth/"
+      "url": "https://www.synthtopia.com/content/2026/12/21/monocle-instruments-intros-sors-a-semi-modular-west-coast-software-synth/",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-21",
@@ -287,7 +288,8 @@
       "title": "Past To Future CSA-424",
       "summary": "Plugin modeled on a four-track cassette portastudio, with channel preamps and EQ, 16 tape formulations, two speeds, varispeed and noise reduction, for adding lo-fi wobble and saturation to stems or buses.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/21/csa-424-puts-a-four-track-cassette-recorder-into-your-daw/"
+      "url": "https://www.synthtopia.com/content/2026/12/21/csa-424-puts-a-four-track-cassette-recorder-into-your-daw/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-21",
@@ -295,7 +297,8 @@
       "title": "Fovea Acoustics LensVox",
       "summary": "Free vocal ambience plugin combining reverb types, synced delay and a wide space effect that automatically duck under the singer and bloom between phrases, keeping vocals upfront without manual automation.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/21/fovea-acoustics-releases-free-lensvox-vocal-effects-plugin/"
+      "url": "https://www.synthtopia.com/content/2026/12/21/fovea-acoustics-releases-free-lensvox-vocal-effects-plugin/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-21",
@@ -303,7 +306,8 @@
       "title": "TronixSynth Pokari",
       "summary": "Handmade four-voice touch synth inspired by the Atari POKEY chip, played via 12 touch pads, knobs and a light sensor, offering gritty 8-bit tones alongside conventional sounds for chiptune-flavoured electro.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/21/tronixsynth-introduces-pokari-pokey-inspired-touch-synth/"
+      "url": "https://www.synthtopia.com/content/2026/12/21/tronixsynth-introduces-pokari-pokey-inspired-touch-synth/",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-20",
@@ -311,7 +315,8 @@
       "title": "VirSyn Tera Pro 3.4",
       "summary": "Free update to the iOS/macOS modular synth adds a sample oscillator that loads your own recordings or Freesound finds, with granular and vintage-sampler modes for textures and lo-fi grit.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/20/virsyn-tera-pro-3-4-sample-oscillator/"
+      "url": "https://www.synthtopia.com/content/2026/12/20/virsyn-tera-pro-3-4-sample-oscillator/",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-19",
@@ -319,7 +324,8 @@
       "title": "SoundForce SFC-5 V3",
       "summary": "Dedicated USB MIDI controller with 73 knobs and switches laid out for Prophet-5 software, now with a display and two-way sync with Arturia's Prophet-5 V, so plugin patching feels like the real panel.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/19/soundforce-sfc-5-v3-brings-hands-on-control-to-prophet-5-software-synths/"
+      "url": "https://www.synthtopia.com/content/2026/12/19/soundforce-sfc-5-v3-brings-hands-on-control-to-prophet-5-software-synths/",
+      "cat": "studio"
     },
     {
       "date": "2026-12-19",
@@ -327,7 +333,8 @@
       "title": "Electro-Smith Daisy Seed3 Desktop Dev Kit",
       "summary": "Development board with knobs, switches, audio, MIDI and CV I/O built around the new Daisy Seed3, aimed at producers who want to prototype their own synths, effects or samplers without designing hardware from scratch.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/19/daisy-seed3-desktop-dev-kit-makes-it-easier-to-build-custom-synths-effects-and-samplers/"
+      "url": "https://www.synthtopia.com/content/2026/12/19/daisy-seed3-desktop-dev-kit-makes-it-easier-to-build-custom-synths-effects-and-samplers/",
+      "cat": "modular"
     },
     {
       "date": "2026-12-19",
@@ -335,7 +342,8 @@
       "title": "DroloFX x Butterfly Effects Kanopi",
       "summary": "Stereo pedal pairing two loopers with granular slicing, pitch and reverse control plus onboard effects and MIDI sync; handy for live resampling of synth lines and building evolving textures in time.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/19/drolofx-kanopi-pedal-combines-two-stereo-loopers-with-granular-effects/"
+      "url": "https://www.synthtopia.com/content/2026/12/19/drolofx-kanopi-pedal-combines-two-stereo-loopers-with-granular-effects/",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-17",
@@ -343,7 +351,8 @@
       "title": "Nyström Instruments HUM 2",
       "summary": "Multi-timbral polysynth with several sound engines and generative sequencing, first shown at Superbooth and now shipping; a hands-on box for evolving parts and ambient-leaning grooves.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html"
+      "url": "https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-19",
@@ -351,7 +360,8 @@
       "title": "Waldorf Lector 2",
       "summary": "Overhauled vocoder plugin with up to 100 bands and three blendable carriers: an internal synth, a Streichfett string engine or external sidechain. Good for turning drum loops and spoken hooks into tonal layers.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/19/waldorf-lector-2-vocoder-three-carrier-sources/"
+      "url": "https://www.synthtopia.com/content/2026/12/19/waldorf-lector-2-vocoder-three-carrier-sources/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-19",
@@ -359,7 +369,8 @@
       "title": "Steinberg Cubasis 3.9",
       "summary": "Free update for the iOS and Android DAW, adding tape saturation, a MIDI arpeggiator and, on supported Apple devices, separation into as many as six stems. Handy for sketching remixes away from the studio.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-six-part-stem-separation/"
+      "url": "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-six-part-stem-separation/",
+      "cat": "studio"
     },
     {
       "date": "2026-12-18",
@@ -367,7 +378,8 @@
       "title": "Disekt Lab Hiccup",
       "summary": "Max for Live glitch effect for Live 12 running twelve processors across two 16-step lanes, each with its own length. Automating its four patterns gives quick fills and evolving variation on minimal drum loops.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/18/disekt-lab-hiccup-adds-two-lane-glitch-sequencing-to-ableton-live-12/"
+      "url": "https://www.synthtopia.com/content/2026/12/18/disekt-lab-hiccup-adds-two-lane-glitch-sequencing-to-ableton-live-12/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-18",
@@ -375,7 +387,8 @@
       "title": "Slate Digital Sirocco Rack",
       "summary": "Creative multi-effect plugin modelled on a pedalboard, with fifteen modules, including a rotary speaker, arranged in series or parallel. MIDI mapping and automation make it practical for hands-on movement on synths and percussion.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/18/slate-digital-introduces-sirocco-rack-creative-effects-plug-in/"
+      "url": "https://www.synthtopia.com/content/2026/12/18/slate-digital-introduces-sirocco-rack-creative-effects-plug-in/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-18",
@@ -383,7 +396,8 @@
       "title": "Red Mirror Audio COVEN",
       "summary": "Modular soft synth due in January 2027, hosting seven engine types from wavetable to physical modelling that can modulate one another. Morphing between four patch versions suits long, shifting textures and basslines.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/18/red-mirror-audio-coven-combines-seven-synthesis-engines-in-a-modular-software-synth/"
+      "url": "https://www.synthtopia.com/content/2026/12/18/red-mirror-audio-coven-combines-seven-synthesis-engines-in-a-modular-software-synth/",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-17",
@@ -391,7 +405,9 @@
       "title": "Polyend Drums",
       "summary": "Hybrid drum machine pairing analog and digital engines with sample playback, first shown at Superbooth 2026 and now available. One box can cover punchy kicks, synthetic percussion and sampled hats for house and electro.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/polyend-drums-a-hybrid-drum-machine-a-la-tr-1000-from-poland.html"
+      "url": "https://synthanatomy.com/2026/12/polyend-drums-a-hybrid-drum-machine-a-la-tr-1000-from-poland.html",
+      "cat": "hardware",
+      "pick": true
     },
     {
       "date": "2026-12-18",
@@ -399,7 +415,8 @@
       "title": "Fingerlab Phynth",
       "summary": "Six-voice, four-operator FM synth for iOS and macOS, standalone or AUv3, where physics modulators such as gravity and bounce drive the sound. Useful for metallic plucks and drifting percussion that never quite repeat.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/fingerlab-phynth-an-fm-synth-for-ios-macos-with-a-physics-and-aphex-twin-twist.html"
+      "url": "https://synthanatomy.com/2026/12/fingerlab-phynth-an-fm-synth-for-ios-macos-with-a-physics-and-aphex-twin-twist.html",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-17",
@@ -407,7 +424,8 @@
       "title": "Native Instruments Massive XL 2.1",
       "summary": "Free update bringing MPE to the flagship wavetable synth, plus quicker audio-to-preset generation with stereo sample support and a customisable startup patch. Expressive controllers can now shape basses and leads note by note.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html"
+      "url": "https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-17",
@@ -415,7 +433,8 @@
       "title": "GS-Music bree6 Four Octaves Edition",
       "summary": "The six-voice analog polysynth now comes with 49 semi-weighted, aftertouch-equipped keys. Its ladder filter, chorus and delay are unchanged, giving house players more room for two-handed chords and warm pads.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html"
+      "url": "https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-17",
@@ -423,7 +442,8 @@
       "title": "SpaceKidLabs ALIAS & FAX",
       "summary": "Two free open-source plugins: ALIAS builds a synth voice around deliberate sawtooth aliasing, while FAX degrades audio by passing it through a 1-bit image. Quick sources of digital grit for electro and glitchy minimal.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/"
+      "url": "https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/",
+      "cat": "effects"
     },
     {
       "date": "2026-12-16",
@@ -431,7 +451,8 @@
       "title": "Native Instruments Maschine+ 2.4",
       "summary": "Free firmware opening the standalone groovebox to Linux VST plugins loaded from SD card, Lua scripting and root access. Adventurous users can extend their DAW-less rig, though unofficial plugins may affect stability.",
       "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/native-instruments-maschine-2-4-unlocks-its-system-lets-you-use-custom-vsts-and-more.html"
+      "url": "https://synthanatomy.com/2026/12/native-instruments-maschine-2-4-unlocks-its-system-lets-you-use-custom-vsts-and-more.html",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-15",
@@ -439,7 +460,8 @@
       "title": "Audio Hertz Mo.pre",
       "summary": "Pedal-inspired plugin pairing neural-modelled overdrive with a resonant ladder filter, plus tone control and auto gain. A fast way to add bite and movement to basslines, drum loops and acid parts while keeping levels matched.",
       "source": "KVR Audio",
-      "url": "https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599"
+      "url": "https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599",
+      "cat": "effects"
     },
     {
       "date": "2026-12-16",
@@ -447,7 +469,8 @@
       "title": "Akai MPC OS 3.11",
       "summary": "Free MPC firmware adding live and sample-based pitch-to-MIDI, automatic kit slicing from loops, fresh drum-machine and supersaw oscillators plus Euclidean sequencing – handy for flipping grooves into editable house patterns.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/16/akai-mpc-os-3-11-pitch-to-midi-new-synthesis-euclidean-sequencing/"
+      "url": "https://www.synthtopia.com/content/2026/12/16/akai-mpc-os-3-11-pitch-to-midi-new-synthesis-euclidean-sequencing/",
+      "cat": "studio"
     },
     {
       "date": "2026-12-16",
@@ -455,7 +478,8 @@
       "title": "Baby Audio BA-Connect",
       "summary": "A standalone modular playground with 51 building blocks – sound sources, effects, modulators and MIDI tools – for patching custom instruments or whole arrangements; currently open as a free public beta.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/16/baby-audio-ba-connect-modular-music-making-environment/"
+      "url": "https://www.synthtopia.com/content/2026/12/16/baby-audio-ba-connect-modular-music-making-environment/",
+      "cat": "instruments"
     },
     {
       "date": "2026-12-16",
@@ -463,7 +487,8 @@
       "title": "Polyend Tracker CE 1.1.0",
       "summary": "Firmware update for the Tracker CE bringing a new OXIDE synth engine, extra effect plugins and the first community-contributed features, giving the groovebox more sound-design range for minimal and electro sketches.",
       "source": "Gearnews",
-      "url": "https://www.gearnews.com/polyend-tracker-synth/"
+      "url": "https://www.gearnews.com/polyend-tracker-synth/",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-15",
@@ -471,7 +496,8 @@
       "title": "Supercritical Redshift 6 firmware 2.0",
       "summary": "A free OS upgrade gives the Redshift 6 polysynth a phase-driven Delta Wave oscillator engine and a rebuilt preset browser with tags and filters, widening its palette beyond classic analog-style tones.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/15/supercritical-redshift-6-firmware-update-2-0-delta-wave/"
+      "url": "https://www.synthtopia.com/content/2026/12/15/supercritical-redshift-6-firmware-update-2-0-delta-wave/",
+      "cat": "hardware"
     },
     {
       "date": "2026-12-16",
@@ -479,7 +505,8 @@
       "title": "Rubigo Electric Piano",
       "summary": "Free, lightweight tine electric piano plugin built on physical modelling rather than samples, in VST3, CLAP and AU – a low-CPU option for deep house chords and soulful keys layers.",
       "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/"
+      "url": "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/",
+      "cat": "instruments"
     }
   ]
 }

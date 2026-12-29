@@ -1,0 +1,64 @@
+{
+ "issues": [
+  {
+   "n": 5,
+   "from": "2026-12-28",
+   "to": "2027-01-03",
+   "count": 4,
+   "lead": "Hens Hensen SyncTune",
+   "lines": [
+    "PRO-8000 firmware for Behringer PRO-800",
+    "Lihuel Sosa TR-8S Sample Manager",
+    "Pianni Orphea"
+   ]
+  },
+  {
+   "n": 4,
+   "from": "2026-12-21",
+   "to": "2026-12-27",
+   "count": 30,
+   "lead": "Surge XT 1.4.0",
+   "lines": [
+    "Befaco ARK 1.1",
+    "Bespoke 1.3.0",
+    "BLEASS Spectral Gate"
+   ]
+  },
+  {
+   "n": 3,
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "count": 31,
+   "lead": "Polyend Drums",
+   "lines": [
+    "VirSyn Tera Pro 3.4",
+    "Waldorf Lector 2",
+    "Steinberg Cubasis 3.9"
+   ]
+  },
+  {
+   "n": 2,
+   "from": "2026-12-07",
+   "to": "2026-12-13",
+   "count": 27,
+   "lead": "Behringer MINI POPS 7",
+   "lines": [
+    "Tensorpunk VAELIS",
+    "Thorwegian Noaidi",
+    "Retrosynth MySynthesizers.online"
+   ]
+  },
+  {
+   "n": 1,
+   "from": "2026-11-30",
+   "to": "2026-12-06",
+   "count": 32,
+   "lead": "u-he Tyrell Pro",
+   "lines": [
+    "ASM Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
+    "Audio Modeling SWAM Percussion Designer",
+    "Groove OS 3.0 for M-VAVE FM-1"
+   ]
+  }
+ ]
+}
