@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-28",
+      "kind": "software",
+      "title": "Hens Hensen SyncTune",
+      "summary": "Upcoming ARA plug-in that analyses several vocal takes at once, lines up their pitch and syllable timing, and speeds up comping and tuning inside Live 12, Logic, Bitwig, Cubase and REAPER.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "hardware",
+      "title": "PRO-8000 firmware for Behringer PRO-800",
+      "summary": "Free, unofficial replacement firmware turning the PRO-800 into a bi-timbral synth with MPE, a 16-slot mod matrix, a 64-step sequencer with ratchets and probability, and a WebMIDI editor. Experimental: back up first.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/28/free-alternative-firmware-brings-new-features-to-behringers-pro-800-synth/"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "software",
+      "title": "Lihuel Sosa TR-8S Sample Manager",
+      "summary": "Free browser tool for the Roland TR-8S that loads samples over USB without pulling the SD card, batch-converts and trims them, and backs up or reorganises kits and patterns locally.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/28/free-browser-tool-manages-roland-tr-8s-samples-kits-patterns-over-usb/"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "hardware",
+      "title": "Pianni Orphea",
+      "summary": "Pocket 13-key polyphonic keyboard in development, with octave shifting, built-in speaker and sampled sounds, plus USB-C MIDI in and out, so it doubles as a tiny sketchpad controller for your DAW.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/28/pianni-orphea-is-a-compact-13-key-pocket-piano-with-built-in-sound-and-midi/"
+    },
     {
       "date": "2026-12-27",
       "kind": "hardware",
@@ -448,38 +480,6 @@
       "summary": "Free, lightweight tine electric piano plugin built on physical modelling rather than samples, in VST3, CLAP and AU – a low-CPU option for deep house chords and soulful keys layers.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/"
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "software",
-      "title": "Arturia Mix VOCALS",
-      "summary": "Arturia's one-window vocal chain plugin stacks EQ, denoise, dual compressors, de-esser, resonance taming, saturation, doubler and time effects, with genre presets and a live mode for fast vocal toplines.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/15/arturia-releases-mix-vocals-all-in-one-vocal-processor/"
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "software",
-      "title": "Acustica Audio VISTA",
-      "summary": "Free standalone measurement lab for macOS and Windows that profiles plugins and outboard gear across dozens of tests, compares chains side by side and exports data, handy for checking what your saturators really do.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/"
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "hardware",
-      "title": "Hampshire Electronics Cerberus",
-      "summary": "A 16HP Eurorack voice combining a through-zero SSI2130 analog oscillator with two digital engines offering FM, wavetable or noise, plus filters, onboard effects and a quantizer for complete basslines and leads.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/15/hampshire-electronics-cerberus-pairs-ssi2130-analog-vco-with-two-digital-engines/"
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "software",
-      "title": "Keepsake Cartridge",
-      "summary": "Inexpensive Mac drum plugin with four glitchy voices built from tiny sample slices, bitcrushing, one-bit noise and ring mod, plus a tempo-synced buffer for randomised, lo-fi percussion in minimal grooves.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/15/keepsake-cartridge-is-a-four-voice-glitch-drum-synth-for-mac/"
     }
   ]
 }
