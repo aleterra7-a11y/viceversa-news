@@ -1,6 +1,52 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "kind": "software",
+      "cat": "instruments",
+      "title": "AudioKit Pro Super 808 Drums",
+      "summary": "Sample-free, analog-modelled 808 for iOS and macOS, standalone or AUv3, with alternate kick and snare modes, per-drum swing, ratchets, 12 separate outputs and MIDI or stem export. Cheap intro price.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/audiokit-pro-super-808-drums-a-tr-808-emulation-for-ios-and-macos.html",
+      "pick": true
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "hardware",
+      "cat": "hardware",
+      "title": "JT-4000 SDK for Behringer JT-4000 Micro",
+      "summary": "Unofficial open-source SDK and custom firmware by Helge Sverre that lets you write and flash new engines onto the 49€ JT-4000 Micro, with acid, wavetable, drone and groovebox examples ready to load.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "software",
+      "cat": "instruments",
+      "title": "TAL Sampler 5",
+      "summary": "Free major update doubling polyphony to 24 voices and adding formant stretching, Kontakt NCW import, round robin and envelopes per mapping, a parametric EQ and CC control of loop points.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/tal-sampler-v5-multi-sampler-plugin-gets-free-major-update.html"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "hardware",
+      "cat": "modular",
+      "title": "Eowave Redondances",
+      "summary": "26HP Eurorack stereo delay with four tape-style heads, two analog multimode filters in an analog feedback path, variable sample rate down to gritty BBD territory, freeze and wide CV control.",
+      "source": "Synth Anatomy",
+      "url": "https://synthanatomy.com/2026/12/eowave-redondances-a-quad-head-stereo-delay-with-analog-filtering-and-feedback.html"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "software",
+      "cat": "instruments",
+      "title": "Morphoice Polymorph",
+      "summary": "Circuit-modelled take on the Soviet Polivoks duophonic synth with its snarling filter, an Age control and 96 presets, for Mac, Windows and Linux; licences are free until 31 December, then €49.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/29/morphoice-polymorph-recreates-the-formanta-polivoks-as-a-plugin-free-through-year-end/"
+    },
     {
       "date": "2026-12-28",
       "kind": "software",
@@ -8,8 +54,7 @@
       "summary": "Upcoming ARA plug-in that analyses several vocal takes at once, lines up their pitch and syllable timing, and speeds up comping and tuning inside Live 12, Logic, Bitwig, Cubase and REAPER.",
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/",
-      "cat": "effects",
-      "pick": true
+      "cat": "effects"
     },
     {
       "date": "2026-12-28",
@@ -498,15 +543,6 @@
       "source": "Synthtopia",
       "url": "https://www.synthtopia.com/content/2026/12/15/supercritical-redshift-6-firmware-update-2-0-delta-wave/",
       "cat": "hardware"
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "software",
-      "title": "Rubigo Electric Piano",
-      "summary": "Free, lightweight tine electric piano plugin built on physical modelling rather than samples, in VST3, CLAP and AU – a low-CPU option for deep house chords and soulful keys layers.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/",
-      "cat": "instruments"
     }
   ]
 }
