@@ -2,7 +2,7 @@
  "n": 5,
  "from": "2026-12-28",
  "to": "2027-01-03",
- "count": 9,
+ "count": 13,
  "items": [
   {
    "date": "2026-12-30",
@@ -24,6 +24,26 @@
    "source": "Synth Anatomy",
    "url": "https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html",
    "slug": "jt-4000-sdk-for-behringer-jt-4000-micro"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "The Usual Suspects BlueGiant & Goldfinger",
+   "summary": "Free, open-source public betas that run original firmware on emulated DSPs, recreating the Novation Supernova II and Waldorf Q as plugins. You supply the firmware; you get the real engines in your DAW.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/30/usual-suspects-bluegiant-goldfinger-synth-emulators-public-beta/",
+   "slug": "the-usual-suspects-bluegiant-goldfinger"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Sisas My Pai ELECTRIBE MX",
+   "summary": "A Max for Live groovebox for Live 12 modelled on the Electribe EMX-1 workflow: five synth parts, drum section, motion sequencing, loadable PCM slots and separate outputs, all saved inside the Live set.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/30/korg-electribe-emx-1-workflow-comes-to-ableton-live/",
+   "slug": "sisas-my-pai-electribe-mx"
   },
   {
    "date": "2026-12-29",
@@ -54,6 +74,26 @@
    "source": "Synthtopia",
    "url": "https://www.synthtopia.com/content/2026/12/29/morphoice-polymorph-recreates-the-formanta-polivoks-as-a-plugin-free-through-year-end/",
    "slug": "morphoice-polymorph"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "DD3 Studio Tangle",
+   "summary": "Free Max for Live modular synth with over 200 modules, nearly 200 factory patches and deep macro mapping, bundled with a free browser-based course on modular synthesis. Needs Live 12.2 or later.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/29/dd3-studio-releases-tangle-a-free-modular-synth-for-ableton-live/",
+   "slug": "dd3-studio-tangle"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Hugo Brangwyn HB-80",
+   "summary": "A CS-80-inspired poly synth plugin for Mac and Windows with MPE, an on-screen touch ribbon, the classic factory presets plus 80-odd extra patches and retro digital-style reverb and delay.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/29/hb-80-emulates-the-yamaha-cs-80-with-mpe-and-80-patches/",
+   "slug": "hugo-brangwyn-hb-80"
   },
   {
    "date": "2026-12-28",
