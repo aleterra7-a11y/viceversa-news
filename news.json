@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "date": "2026-12-30",
+      "kind": "software",
+      "cat": "instruments",
+      "title": "Sonic Charge Microtonic & Synplant 2 holiday scripts",
+      "summary": "Free add-ons for existing owners: new skins plus five scripts, including per-channel pattern lengths and step reverse/rotate tools for Microtonic and a three-patch layering tool for Synplant 2. Handy for polymetric minimal grooves.",
+      "source": "Sonic State",
+      "url": "https://sonicstate.com/news/2026/12/30/holiday-gifts-from-sonic-charge/"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "software",
+      "cat": "studio",
+      "title": "Apeirophobe Patch Grid",
+      "summary": "A pay-what-you-like Mac editor, standalone or plugin, for the Sequential ProphetX and AS-1 that lays patches out as a visual grid you can morph, mutate, tag and recall via MIDI notes inside your session.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/30/patch-grid-adds-visual-patch-editing-for-sequential-prophetx-and-as-1/"
+    },
     {
       "date": "2026-12-30",
       "kind": "software",
@@ -37,6 +55,15 @@
       "summary": "Unofficial open-source SDK and custom firmware by Helge Sverre that lets you write and flash new engines onto the 49€ JT-4000 Micro, with acid, wavetable, drone and groovebox examples ready to load.",
       "source": "Synth Anatomy",
       "url": "https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "software",
+      "cat": "instruments",
+      "title": "Home Records Label The Infinity",
+      "summary": "A Windows-only hybrid synth that offloads additive synthesis to an NVIDIA RTX card: thousands of partials per layer, live morphing between two patches, MPE, and spectral resynthesis of your own WAV files.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/29/home-records-label-introduces-the-infinity-gpu-powered-hybrid-synth/"
     },
     {
       "date": "2026-12-29",
@@ -516,33 +543,6 @@
       "source": "Synth Anatomy",
       "url": "https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html",
       "cat": "hardware"
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "software",
-      "title": "SpaceKidLabs ALIAS & FAX",
-      "summary": "Two free open-source plugins: ALIAS builds a synth voice around deliberate sawtooth aliasing, while FAX degrades audio by passing it through a 1-bit image. Quick sources of digital grit for electro and glitchy minimal.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/",
-      "cat": "effects"
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "hardware",
-      "title": "Native Instruments Maschine+ 2.4",
-      "summary": "Free firmware opening the standalone groovebox to Linux VST plugins loaded from SD card, Lua scripting and root access. Adventurous users can extend their DAW-less rig, though unofficial plugins may affect stability.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/native-instruments-maschine-2-4-unlocks-its-system-lets-you-use-custom-vsts-and-more.html",
-      "cat": "hardware"
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "software",
-      "title": "Akai MPC OS 3.11",
-      "summary": "Free MPC firmware adding live and sample-based pitch-to-MIDI, automatic kit slicing from loops, fresh drum-machine and supersaw oscillators plus Euclidean sequencing – handy for flipping grooves into editable house patterns.",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/16/akai-mpc-os-3-11-pitch-to-midi-new-synthesis-euclidean-sequencing/",
-      "cat": "studio"
     }
   ]
 }
