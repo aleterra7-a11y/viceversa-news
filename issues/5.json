@@ -2,8 +2,18 @@
  "n": 5,
  "from": "2026-12-28",
  "to": "2027-01-03",
- "count": 16,
+ "count": 19,
  "items": [
+  {
+   "date": "2026-12-31",
+   "kind": "hardware",
+   "cat": "hardware",
+   "title": "Joe Giralt Chimera firmware for preenFM3",
+   "summary": "Free open-source alpha firmware that turns the preenFM3 into a six-part groovebox: FM, modal, virtual analog, sample and drum engines, plus a Euclidean-style generative sequencer, per-part mixer and browser editor.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/",
+   "slug": "joe-giralt-chimera-firmware-for-preenfm3"
+  },
   {
    "date": "2026-12-30",
    "kind": "software",
@@ -64,6 +74,26 @@
    "source": "Synthtopia",
    "url": "https://www.synthtopia.com/content/2026/12/30/patch-grid-adds-visual-patch-editing-for-sequential-prophetx-and-as-1/",
    "slug": "apeirophobe-patch-grid"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "grosserd STECKFELD",
+   "summary": "A cheap modular synth app for Knulli-based TrimUI and Anbernic handhelds, with 47 patchable modules, a slicing sampler, stutter and freeze performance effects and USB/Bluetooth MIDI for sketching on the go.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/",
+   "slug": "grosserd-steckfeld"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "software",
+   "cat": "instruments",
+   "title": "Matthew Harvey Natal",
+   "summary": "Free generative synth for iOS and Mac, also an AUv3, that derives key, scale, arpeggios and effects from zodiac pairings; the Pro upgrade adds MIDI in/out, controller mapping and more voices for ambient beds.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/30/new-software-synth-natal-turns-zodiac-signs-into-generative-music/",
+   "slug": "matthew-harvey-natal"
   },
   {
    "date": "2026-12-29",

@@ -1,6 +1,33 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2026-12-31",
+      "kind": "hardware",
+      "cat": "hardware",
+      "title": "Joe Giralt Chimera firmware for preenFM3",
+      "summary": "Free open-source alpha firmware that turns the preenFM3 into a six-part groovebox: FM, modal, virtual analog, sample and drum engines, plus a Euclidean-style generative sequencer, per-part mixer and browser editor.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "software",
+      "cat": "instruments",
+      "title": "grosserd STECKFELD",
+      "summary": "A cheap modular synth app for Knulli-based TrimUI and Anbernic handhelds, with 47 patchable modules, a slicing sampler, stutter and freeze performance effects and USB/Bluetooth MIDI for sketching on the go.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "software",
+      "cat": "instruments",
+      "title": "Matthew Harvey Natal",
+      "summary": "Free generative synth for iOS and Mac, also an AUv3, that derives key, scale, arpeggios and effects from zodiac pairings; the Pro upgrade adds MIDI in/out, controller mapping and more voices for ambient beds.",
+      "source": "Synthtopia",
+      "url": "https://www.synthtopia.com/content/2026/12/30/new-software-synth-natal-turns-zodiac-signs-into-generative-music/"
+    },
     {
       "date": "2026-12-30",
       "kind": "software",
@@ -514,34 +541,6 @@
       "summary": "Multi-timbral polysynth with several sound engines and generative sequencing, first shown at Superbooth and now shipping; a hands-on box for evolving parts and ambient-leaning grooves.",
       "source": "Synth Anatomy",
       "url": "https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html",
-      "cat": "hardware"
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "hardware",
-      "title": "Polyend Drums",
-      "summary": "Hybrid drum machine pairing analog and digital engines with sample playback, first shown at Superbooth 2026 and now available. One box can cover punchy kicks, synthetic percussion and sampled hats for house and electro.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/polyend-drums-a-hybrid-drum-machine-a-la-tr-1000-from-poland.html",
-      "cat": "hardware",
-      "pick": true
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "software",
-      "title": "Native Instruments Massive XL 2.1",
-      "summary": "Free update bringing MPE to the flagship wavetable synth, plus quicker audio-to-preset generation with stereo sample support and a customisable startup patch. Expressive controllers can now shape basses and leads note by note.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/native-instruments-massive-xl-review-flagship-wavetable-synth.html",
-      "cat": "instruments"
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "hardware",
-      "title": "GS-Music bree6 Four Octaves Edition",
-      "summary": "The six-voice analog polysynth now comes with 49 semi-weighted, aftertouch-equipped keys. Its ladder filter, chorus and delay are unchanged, giving house players more room for two-handed chords and warm pads.",
-      "source": "Synth Anatomy",
-      "url": "https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html",
       "cat": "hardware"
     }
   ]
